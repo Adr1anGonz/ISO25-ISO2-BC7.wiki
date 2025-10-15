@@ -1,1 +1,1 @@
-https://github.com/TLY5/ISO25-ISO2-BC7.git
+https://github.com/DiegoOliverOrtiz/Biblioteca-LLMs-ChatGPT.5.git
