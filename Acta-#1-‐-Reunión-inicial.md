@@ -85,7 +85,7 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 | RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
 
 
-### 3. Asignación de roles inicial
+### 3. Asignación inicial de roles
 - Coordinador general: Adrián González
 - Responsable de Documentación y Wiki: Asier Lizcano
 - Responsable de Planificación y Costes: Jose Diaz
