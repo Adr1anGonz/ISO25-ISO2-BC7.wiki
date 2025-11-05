@@ -1,5 +1,5 @@
 # Índice
----
+
 - Inicio
 - Historial del proyecto
 - Actas de reunión
@@ -7,4 +7,3 @@
 - Autoevaluación y opiniones
 
 ## Iteraciones
----
