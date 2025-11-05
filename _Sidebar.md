@@ -1,4 +1,4 @@
-#Índice
+# Índice
 -----
 - Inicio
 - Historial del proyecto
@@ -6,5 +6,5 @@
 - Diseño de ramas
 - Autoevaluación y opiniones
 
-##Iteraciones
+## Iteraciones
 -----
