@@ -8,3 +8,5 @@
 - [Práctica desarrollo de software con LLMs](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Pr%C3%A1ctica-Desarrollo-de-software-con-LLMs)
 
 ## Iteraciones
+### Fase inicial
+- Iteración 0
