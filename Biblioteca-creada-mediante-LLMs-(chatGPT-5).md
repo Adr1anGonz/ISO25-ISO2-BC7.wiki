@@ -1,1 +1,0 @@
-https://github.com/DiegoOliverOrtiz/Biblioteca-LLMs-ChatGPT.5.git
