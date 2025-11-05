@@ -5,5 +5,6 @@
 - [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n)
 - Diseño de ramas
 - Autoevaluación y opiniones
+- [Práctica desarrollo de software con LLMs](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Pr%C3%A1ctica-Desarrollo-de-software-con-LLMs)
 
 ## Iteraciones
