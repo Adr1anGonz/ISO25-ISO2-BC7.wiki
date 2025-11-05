@@ -28,31 +28,62 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 	Por simplicidad asumiremos que tendremos una Iteración 0 en la fase de inicio, varias iteraciones correspondientes a la realización de los diferentes casos de uso, y una última Iteración N, que se ejecutaría en la fase de transición y donde se realizarían tareas relacionadas con el cierre del proyecto, como la integración, las pruebas de integración, el despliegue, el manual de usuario, etcétera. Supongamos que el coste de la iteración 0 es de 1000 € , y el coste de la iteración N es de 2000 €. Tened en cuenta que esos costes son los correspondientes a recursos humanos. Sería interesante discutir si hay algún coste más que se deba incluir (en esto pueden ayudar los miembros del equipo de trabajo que estén cursando la intensificación de tecnologías de información).
 ### 2. Identificación de requisitos
 #### 2.1. Requisitos funcionales
-##### 2.1.1 Para los estudiantes
+##### 2.1.1. Para los estudiantes
 
-|  ID  |                   Nombre                    | Descripción |
-| :--: | :-----------------------------------------: | ----------- |
-| RF1  | Búsqueda general del catálogo bibliográfico |             |
-| RF2  |    Búsqueda por asignaturas matriculadas    |             |
-| RF3  |      Reserva y renovación de préstamos      |             |
-| RF4  |       Acceso a recursos electrónicos        |             |
-| RF5  |     Consulta de historial de préstamos      |             |
-| RF6  |    Solicitud de adquisición de material     |             |
-| RF7  |         Notificaciones automáticas          |             |
-| RF8  |         Reserva de espacios físicos         |             |
-| RF9  |            Préstamo de hardware             |             |
-| RF10 |         Acceso a grupos de estudio          |             |
-| RF11 |         Acceso a clubes de lectura          |             |
-##### Para los docentes e investigadores
+|  ID  |                   Nombre                    | Descripción                                                                                 |
+| :--: | :-----------------------------------------: | ------------------------------------------------------------------------------------------- |
+| RF1  | Búsqueda general del catálogo bibliográfico | Permitir buscar libros, revistas, tesis o recursos digitales por título, autor o categoría. |
+| RF2  |    Búsqueda por asignaturas matriculadas    | Mostrar material relevante de las asignaturas en las que el estudiante está inscrito.       |
+| RF3  |      Reserva y renovación de préstamos      | Permitir reservar libros y renovar préstamos activos desde su cuenta.                       |
+| RF4  |       Acceso a recursos electrónicos        | Acceder a bases de datos, e-books y materiales digitales con control de permisos.           |
+| RF5  |     Consulta de historial de préstamos      | Mostrar la lista de préstamos actuales, vencidos y pasados.                                 |
+| RF6  |    Solicitud de adquisición de material     | Enviar solicitudes de compra de libros o recursos específicos.                              |
+| RF7  |         Notificaciones automáticas          | Recibir avisos de vencimiento y disponibilidad de reservas.                                 |
+| RF8  |         Reserva de espacios físicos         | Solicitar uso de salas de estudio o equipos compartidos.                                    |
+| RF9  |            Préstamo de hardware             | Permitir pedir prestado material informático (portátiles, tablets, etc.).                   |
+| RF10 |         Acceso a grupos de estudio          | Participar en grupos por asignaturas o intereses.                                           |
+| RF11 |         Acceso a clubes de lectura          | Unirse a clubs generales o temáticos.                                                       |
+##### 2.1.2. Para los docentes e investigadores
 
-|  ID  |                 Nombre                 | Descripción |
-| :--: | :------------------------------------: | ----------- |
-| RF12 |  Gestión de bibliografía recomendada   |             |
-| RF13 | Gestión de bibliografía para proyectos |             |
-| RF14 |      Gestión de grupos de estudio      |             |
-| RF15 |                                        |             |
-| RF16 |                                        |             |
-| RF17 |                                        |             |
+|  ID  |                 Nombre                  | Descripción                                                           |
+| :--: | :-------------------------------------: | --------------------------------------------------------------------- |
+| RF12 |   Gestión de bibliografía recomendada   | Crear, editar y publicar listas de bibliografía para sus asignaturas. |
+| RF13 | Gestión de bibliografía para proyectos  | Añadir y administrar referencias para investigaciones y proyectos.    |
+| RF14 |      Gestión de grupos de estudio       | Crear o moderar grupos de estudio.                                    |
+| RF15 |     Consulta de estadísticas de uso     | Consultar el uso de recursos por sus alumnos o investigadores.        |
+| RF16 | Acceso ampliado a recursos restringidos | Acceder a material reservado para proyectos o investigación.          |
+| RF17 |  Solicitud de estudios bibliométricos   | Pedir informes para acreditaciones o convocatorias (sexenios, ANECA). |
+##### 2.1.3. Para el personal bibliotecario
+
+|  ID  |               Nombre                | Descripción                                                         |
+| :--: | :---------------------------------: | ------------------------------------------------------------------- |
+| RF18 |         Gestión de usuarios         | Alta, baja y modificación de usuarios de tipo docente y estudiante. |
+| RF19 | Gestión de recursos bibliográficos  | Alta, baja y modificación de libros y recursos.                     |
+| RF20 | Gestión de préstamos y devoluciones | Registrar préstamos, devoluciones y penalizaciones.                 |
+| RF21 | Control de reservas y renovaciones  | Revisar y aprobar solicitudes de reserva.                           |
+| RF22 |  Inventario de materiales físicos   | Controlar el stock de libros, equipos y recursos.                   |
+| RF23 |  Generación de informes operativos  | Crear reportes de uso de materiales físicos y digitales.            |
+| RF24 |    Gestión de clubes de lectura     | Crear y moderar clubes de lectura                                   |
+##### 2.1.4. Para administradores del sistema
+
+|  ID  |                    Nombre                     | Descripción                                                                                            |
+| :--: | :-------------------------------------------: | ------------------------------------------------------------------------------------------------------ |
+| RF25 |       Configuración general del sistema       | Definir políticas de préstamo, horarios y parámetros.                                                  |
+| RF26 |          Gestión de roles y permisos          | Asignar permisos a los distintos tipos de usuarios.                                                    |
+| RF27 |           Auditoría de actividades            | Registrar logs de acciones y operaciones del sistema.                                                  |
+| RF28 | Integración con otros sistemas universitarios | Conectar con el sistema académico y el inicio de sesión único (SSO).                                   |
+| RF29 |     Generación de estadísiticas globales      | Crear reportes de uso a nivel institucional, rendimiento del sistema, datos históricos, métricas, etc… |
+| RF30 |          Gestión de actualizaciones           | Aplicar nuevas versiones y parches del software.                                                       |
+#### 2.2. Requisitos no funcionales
+
+|  ID  |               Nombre               | Descripción                                                                                                                     |
+| :--: | :--------------------------------: | ------------------------------------------------------------------------------------------------------------------------------- |
+| RNF1 | Compatibilidad e interoperabilidad | La aplicación debe integrarse fácilmente con otros servicios de la universidad (SSO, sistemas de gestión, etc.).                |
+| RNF2 |            Arquitectura            | El sistema debe tener una arquitectura cliente-servidor.                                                                        |
+| RNF3 |            Portabilidad            | Debe poder ejecutarse en distintos sistemas operativos (Windows, Linux, Mac, Android, iPhoneOS, iPadOS) y accederse por la web. |
+| RNF4 |           Accesibilidad            | Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                                                |
+| RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
+
 
 ### 3. Asignación de roles inicial
 - Coordinador general: Adrián González
