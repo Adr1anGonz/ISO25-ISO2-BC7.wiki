@@ -1,4 +1,4 @@
-[Inicio](url)/[Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n)/[Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%231-%E2%80%90-Reuni%C3%B3n-inicial)
+#### [Inicio](url) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%231-%E2%80%90-Reuni%C3%B3n-inicial)
 ---
 # #1 - Reunión inicial - 15/10/25
 ## Asistentes
