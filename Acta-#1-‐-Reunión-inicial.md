@@ -7,8 +7,6 @@
 - Adrián González
 
 El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad de horarios al ser de distintos grupos de clase.
-## Fecha y hora
-15 de octubre de 2025, de 10:00 a 11:30
 ## Orden del día
 ### 1. Creación y redacción de supuestos del problema
 - Un Requisito Funcional se mapeará en un solo Caso de Uso (1:1).
@@ -86,11 +84,19 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 | RNF4 |           Accesibilidad            | Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                                                |
 | RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
 
-
-### 3. Asignación inicial de roles
+### 3. Asignación de roles inicial
 - Coordinador general: Adrián González
 - Responsable de Documentación y Wiki: Asier Lizcano
 - Responsable de Planificación y Costes: Jose Diaz
 - Responsable de UML / Visual Paradigm: Miguel Cruz
 - Responsable de GitHub / Configuración: Diego Oliver
 - Responsable de Maven / Planificación: Raul Grey
+## Dudas
+En esta reunión no surgieron dudas entre los miembros.
+## Próximas tareas
+- Para los próximos días debemos ir comenzando a crear el PUD y planificar cada requisito, pero antes debemos crear un diagrama de casos de uso para ver visualmente qué requisitos dependen de otros y así poder asignar prioridad a cada uno. 
+- Reunirnos el día 20/10 para llevar a cabo el punto anterior y solventar dudas que tengamos entre nosotros estos días al leer el enunciado.
+## Errores cometidos hasta la fecha a solventar
+No hay errores al ser la primera reunión y el inicio del proyecto.
+## Fecha y hora
+15 de octubre de 2025, de 10:00 a 11:30
