@@ -15,13 +15,13 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 - Asumimos que el coste por hora es equitativo para todos y al ser desarrolladores inexpertos se nos asignará un sueldo de 12€/hora.
 - Asumimos una jornada laboral de 40 horas/semana por miembro del equipo. El equipo puede realizar horas extras cobradas al doble si es con el fin de evitar que se quede una o dos horas de esfuerzo restantes ralentizando el proyecto por tener que hacer solo esas horas el día siguiente.
 - En la planificación no se trabajará los fines de semana (sábados y domingos) ni los días festivos (las reuniones sí podrán serlo), en caso de que el desarrollo se extienda los empleados no trabajarán teniendo vacaciones en el periodo de navidad (del 20 de diciembre al 9 de enero ambos incluidos) ni en semana santa (del 27 de marzo al 6 de abril ambos incluidos). Como excepción se podrá trabajar en cualquiera de los días indicados si es para realizar una reunión (se especifica más abajo).
-- La prioridad se designará teniendo en cuenta el siguiente orden: 1º que tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependan de este se le dará mayor prioridad), 2º importancia para el cliente: tendrán más importancia los requisitos para el funcionamiento básico de la aplicación (gestiones y controles) y posteriormente se le dará más importancia a elementos con interfaz ya que el cliente podrá ver mejor el progreso del sistema, 3º dificultad, esta se establecerá en función de si para implementarlo solo hay que aplicar lógica y condicionales, o si hay que implementar una base de datos o si hay que establecer un sistema distribuido (seguid el orden de asignaturas de la carrera ejemplo: prog2<redes2<bbdd<inteligentes).
+- La prioridad se designará teniendo en cuenta el siguiente orden: 1º que tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependan de este se le dará mayor prioridad), 2º importancia para el cliente: tendrán más importancia los requisitos para el funcionamiento básico de la aplicación (gestiones y controles) y posteriormente se le dará más importancia a elementos con interfaz ya que el cliente podrá ver mejor el progreso del sistema, 3º dificultad, los requisitos más complejos como controles serán más difíciles que sistemas de interacción como recibir notificaciones o acceder a un buscador.
 - De esas horas de carga total de trabajo se reparten con el siguiente porcentaje:
 	- Requisitos=5%, a menos que sean más de 6 horas en cuyo caso se reparten las horas equitativamente entre el resto 
 	 - Analisis=15% 
 	 - Diseño=25% 
-	 - Implementación=45% 
-	 - Pruebas=10%
+	 - Implementación=35% 
+	 - Pruebas=20%
 	 (Nota: estos porcentajes son orientativos y aún no son definitivos)
 - El día que se termine un caso de uso no se podrá empezar otro distinto
 - Los días de reunión tampoco se podrá avanzar en el proyecto, las horas de cada reunión tendrán un nº de horas variables según lo que se tarde en ellas, el coste por reunión es fijo a 10€/hora*\participante en la reunión, este coste se duplica si el equipo se reune en fin de semana o festivo (se consideran horas extra)-
