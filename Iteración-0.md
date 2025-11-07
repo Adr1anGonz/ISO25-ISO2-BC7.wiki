@@ -90,8 +90,8 @@ Para ello, hemos examinado el enunciado identificando los todos los requisitos f
 | RNF4 |           Accesibilidad            | Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                                                |
 | RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
 # Diagrama de casos de uso
+<img width="614" height="653" alt="Diagrama CDU v2" src="https://github.com/user-attachments/assets/f83b3c24-625b-47ef-9338-4c1991f259b2" />
 
-![[Diagrama CDU v2.png]]
 # Mapeo de requisitos a casos de uso y prioridad
 Tal y como hemos puesto en nuestros supuestos, cada requisitos será un caso de uso (1:1). Estos tendrán un nivel de prioridad del 1 al 10, siendo 1 la máxima y 10 la mínima asignado de acuerdo a 3 reglas:
 - 1º - Qué tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependencia de este se les dará mayor prioridad).
