@@ -1,6 +1,8 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%231-%E2%80%90-Reuni%C3%B3n-inicial)
 ---
 # #1 - Reunión inicial - 15/10/25
+## Fecha y hora
+15 de octubre de 2025, de 10:00 a 11:30
 ## Asistentes
 - Diego Oliver
 - Miguel Cruz
@@ -22,10 +24,8 @@ Para llevar a cabo el proyecto, hemos decidido asignar estos roles a cada miembr
 - Responsable de Maven / Planificación: Raul Grey
 ## Dudas
 En esta reunión no surgieron dudas entre los miembros.
+## Errores a solventar cometidos hasta la fecha
+No hay errores al ser la primera reunión y el inicio del proyecto.
 ## Próximas tareas
 - Para los próximos días debemos ir comenzando la iteración 0, en la que estableceremos la planificación del PUD. En los siguientes días debemos crear un diagrama de casos de uso para ver visualmente qué requisitos dependen de otros y así poder asignar prioridad a cada uno. 
 - Reunirnos el día 20/10 para llevar a cabo el punto anterior y solventar dudas que tengamos entre nosotros estos días al leer el enunciado.
-## Errores cometidos hasta la fecha a solventar
-No hay errores al ser la primera reunión y el inicio del proyecto.
-## Fecha y hora
-15 de octubre de 2025, de 10:00 a 11:30
