@@ -22,9 +22,10 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 	 - Diseño=25% 
 	 - Implementación=35% 
 	 - Pruebas=20%
-- El día que se termine un caso de uso no se podrá empezar otro distinto
-- Los días de reunión tampoco se podrá avanzar en el proyecto, las horas de cada reunión tendrán un nº de horas variables según lo que se tarde en ellas, el coste por reunión es fijo a 10€/hora*\participante en la reunión, este coste se duplica si el equipo se reune en fin de semana o festivo (se consideran horas extra)-
-	Por simplicidad asumiremos que tendremos una Iteración 0 en la fase de inicio, varias iteraciones correspondientes a la realización de los diferentes casos de uso, y una última Iteración N, que se ejecutaría en la fase de transición y donde se realizarían tareas relacionadas con el cierre del proyecto, como la integración, las pruebas de integración, el despliegue, el manual de usuario, etcétera. Supongamos que el coste de la iteración 0 es de 1000 € , y el coste de la iteración N es de 2000 €. Tened en cuenta que esos costes son los correspondientes a recursos humanos. Sería interesante discutir si hay algún coste más que se deba incluir (en esto pueden ayudar los miembros del equipo de trabajo que estén cursando la intensificación de tecnologías de información).
+- El día que se termine un caso de uso no se podrá empezar otro distinto.
+- Los días de reunión tampoco se podrá avanzar en el proyecto (con una excepción que mencionamos al final del párrafo), las horas de cada reunión tendrán un nº de horas variables según lo que se tarde en ellas, el coste por reunión es fijo a 10€/hora*(participante en la reunión), este coste se duplica si el equipo se reúne en fin de semana o festivo (se consideran horas extra). Las reuniones a partir del 14 de noviembre se puede trabajar en el proyecto, pero será en horario extralaboral, por tanto serán horas extra (20€/hora al ser una reunión), debido a que se desconoce cuantas reuniones se harán posteriores a ese día se supone para realizar un presupuesto que: se harán 8 reuniones más, que en todas las reuniones participarán todos los miembros y finalmente que todas las reuniones serán de 2 horas, dando un coste total a sumar al final del proyecto de: 1920€
+-Por simplicidad asumiremos que tendremos una Iteración 0 en la fase de inicio, varias iteraciones correspondientes a la realización de los diferentes casos de uso, y una última Iteración N, que se ejecutaría en la fase de transición y donde se realizarían tareas relacionadas con el cierre del proyecto, como la integración, las pruebas de integración, el despliegue, el manual de usuario, etcétera. Supongamos que el coste de la iteración 0 es de 1000 € , y el coste de la iteración N es de 2000 €.
+
 ### 2. Identificación de requisitos
 #### 2.1. Requisitos funcionales
 ##### 2.1.1. Para los estudiantes
@@ -72,7 +73,8 @@ El resto de miembros del grupo no pudieron asistir debido a la incompatibilidad 
 | RF27 |           Auditoría de actividades            | Registrar logs de acciones y operaciones del sistema.                                                  |
 | RF28 | Integración con otros sistemas universitarios | Conectar con el sistema académico y el inicio de sesión único (SSO).                                   |
 | RF29 |     Generación de estadísiticas globales      | Crear reportes de uso a nivel institucional, rendimiento del sistema, datos históricos, métricas, etc… |
-| RF30 |          Gestión de actualizaciones           | Aplicar nuevas versiones y parches del software.                                                       |
+| RF30 |          Gestión de actualizaciones           | Aplicar nuevas versiones y parches del software.       
+| RF30 |          Validar sesión           | Al acceder al sistema cualquier usuario no identificado debe iniciar sesión.                                                 |
 #### 2.2. Requisitos no funcionales
 
 |  ID  |               Nombre               | Descripción                                                                                                                     |
