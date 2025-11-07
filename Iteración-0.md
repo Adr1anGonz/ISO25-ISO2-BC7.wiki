@@ -2,7 +2,12 @@
 ---
 # Introducción
 En esta iteración nuestro objetivo será establecer nuestra planificación del PUD, estimar la duración y coste del proyecto, y la agenda que seguiremos para el resto de iteraciones. 
-Para ello, hemos examinado el enunciado identificando los todos los requisitos funcionales y no funcionales, los hemos trasladado a un diagrama de casos de uso, les hemos asignado prioridad y finalmente hemos realizado la planificación del proyecto junto con la gestión de configuración y calidad. Adicionalmente hemos creado una serie de supuestos a fin de completar los datos del enunciado proporcionado.
+Para llevar a cabo este objetivo:
+- Hemos examinado el enunciado, identificando los todos los requisitos funcionales y no funcionales.
+- Adicionalmente, hemos creado una serie de supuestos a fin de completar los datos del enunciado proporcionado.
+- Estos requisitos han sido mapeados en un diagrama de casos de uso, asignándoles prioridad. 
+- Hemos realizado la planificación del proyecto junto con la gestión de configuración y calidad, teniendo en cuenta los requisitos de mayor prioridad.
+- Además hemos estimado los costes y la duración del proyecto, mediante una agenda.
 # Supuestos para complementar el enunciado
 - Un Requisito Funcional se mapeará en un Caso de Uso (1:1).
 - Un Caso de Uso se realizará en una y sólo una iteración (1:1).
