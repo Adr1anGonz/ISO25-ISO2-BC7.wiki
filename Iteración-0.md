@@ -108,8 +108,8 @@ Además, las horas se repartirán de acuerdo con las siguientes proporciones:
 - Pruebas = 20%
 
 La justificación completa de la prioridad asignada a cada caso de uso, así como los cálculos, tablas y hojas de cálculo empleadas para la estimación del esfuerzo y la creación de la planificación se encuentran en estos documentos:
-- [Justificación de la planificación]()
-- 
+- [Justificación de la planificación](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/jose_diaz5_alu_uclm_es/Documents/Justificaci%C3%B3n%20de%20la%20planificaci%C3%B3n.docx?d=w9350079b7781403bb4fafa0ed46a0fa5&csf=1&web=1&e=870d2h)
+- [RAPID y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)
 
 Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y esfuerzos:
 
