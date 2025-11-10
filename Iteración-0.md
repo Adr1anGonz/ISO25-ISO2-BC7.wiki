@@ -9,6 +9,7 @@ Para llevar a cabo este objetivo:
 - Hemos realizado la planificación del proyecto junto con la gestión de configuración y calidad, teniendo en cuenta los requisitos de mayor prioridad.
 - Además hemos estimado los costes y la duración del proyecto, mediante una agenda.
 # Supuestos para complementar el enunciado
+A fin de completar el enunciado para tener todos los datos necesarios para realizar la planificación y la estimación de esfuerzo y costes, hemos decidido crear varios supuestos, tal y como hemos hecho en los ejercicios de clases de teoría. Los supuestos son:
 - Un Requisito Funcional se mapeará en un Caso de Uso (1:1).
 - Un Caso de Uso se realizará en una y sólo una iteración (1:1).
 - El día que se termine un caso de uso no se podrá empezar otro distinto.
@@ -16,12 +17,12 @@ Para llevar a cabo este objetivo:
 - Asumimos que el coste por hora es equitativo para todos y al ser desarrolladores inexpertos será de 12€ a la hora.
 - Asumimos una jornada laboral de 40 horas a la semana por miembro del equipo (8 al día). El equipo puede realizar horas extras (pagándose a 24€ cada hora) si es con el fin de evitar que queden horas de esfuerzo sueltas antes de finalizar un caso de uso, lo que ralentizaría el proyecto por tener que hacer solo esas horas el día siguiente.
 - Para la planificación, no se trabajará los fines de semana (sábados y domingos) ni los días festivos. En caso de que el desarrollo se extienda, los empleados no trabajarán en periodo vacacional (del 20 de diciembre al 9 de enero ambos incluidos).
-- Los días de reunión tampoco se podrá avanzar en el proyecto (con una excepción que mencionamos al final del párrafo). Las reuniones tendrán una duración variable según los temas a tratar y las dudas o desacuerdos del equipo, siendo el coste por reunión de 10€ por cada hora y cada participante. Este coste se duplica si el equipo tuviera que reunirse durante un fin de semana o festivo. Las reuniones que tengan lugar a partir del 14 de noviembre, serán complementarias a las iteraciones del proyecto, computándose como horas extra (24€ cada hora). Debido a que se desconoce cuantas reuniones se harán posteriores a ese día se supone para realizar un presupuesto que: 
+- Los días de reunión tampoco se podrá avanzar en el proyecto (con una excepción que mencionamos al final del párrafo). Las reuniones tendrán una duración variable según los temas a tratar y las dudas o desacuerdos del equipo, siendo el coste por reunión de 10€ por cada hora y participante. Este coste se duplica si el equipo tuviera que reunirse durante un fin de semana o festivo. Las reuniones que tengan lugar a partir del 14 de noviembre, serán complementarias a las iteraciones del proyecto, computándose como horas extra (24€ cada hora). Debido a que se desconoce cuantas reuniones se harán posteriores a ese día, supondremos, para realizar un presupuesto, que: 
 	- Se harán 8 reuniones más.
 	- Que en todas las reuniones participarán todos los miembros.
 	- Que todas las reuniones serán de 2 horas.
 	- Siendo el coste total de estas reuniones 1920€.
-- Por simplicidad asumiremos que tendremos una Iteración 0 en la fase de inicio, varias iteraciones correspondientes a la realización de los diferentes casos de uso, y una última Iteración N, que se ejecutaría en la fase de transición y donde se realizarían tareas relacionadas con el cierre del proyecto, como la integración, las pruebas de integración, el despliegue, el manual de usuario, etcétera. Supondremos que el coste de la iteración 0 será de 1000 € , y el coste de la iteración N será de 2000 €. Lo que cobrarán nuestros desarrolladores durante las horas de trabajo de la implementación 0 será también de 12€/hora este dinero saldrá del presupuesto para ambas iteraciones (312€ en total por persona), el dinero sobrante de ambas iteraciones se asume que se invierte en gestión, equipos, materiales, etc.
+- Por simplicidad asumiremos que tendremos una Iteración 0 en la fase de inicio, varias iteraciones correspondientes a la realización de los diferentes casos de uso, y una última Iteración N, que se ejecutaría en la fase de transición y donde se realizarían tareas relacionadas con el cierre del proyecto, como la integración, las pruebas de integración, el despliegue, el manual de usuario, etcétera. Supondremos que el coste de la iteración 0 será de 1000 € , y el coste de la iteración N será de 2000 €.
 - La prioridad de los requisitos funcionales se designará teniendo en cuenta el siguiente orden: 
 	- 1º - Qué tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependan de este se le dará mayor prioridad).
 	- 2º - Importancia para el cliente: tendrán más importancia los requisitos para el funcionamiento básico de la aplicación (gestiones y controles) y posteriormente se le dará más importancia a elementos con interfaz ya que el cliente podrá ver mejor el progreso del sistema.
@@ -32,6 +33,8 @@ Para llevar a cabo este objetivo:
 	- Diseño = 25%
 	- Implementación = 35%
 	- Pruebas = 20%
+- La fecha de inicio del proyecto es la fecha de la primera reunión realizada.
+- En el PUD, las horas extras se repartirán de manera equitativa entre todos los miembros.
 # Requisitos
 ## Requisitos funcionales
 ### Estudiantes
@@ -95,8 +98,8 @@ Para llevar a cabo este objetivo:
 | RNF4 |           Accesibilidad            | Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                                                |
 | RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
 # Diagrama de casos de uso
-<img width="614" height="653" alt="Diagrama CDU v2" src="https://github.com/user-attachments/assets/f83b3c24-625b-47ef-9338-4c1991f259b2" />
 
+<img width="614" height="653" alt="Diagrama CDU v2" src="https://github.com/user-attachments/assets/f83b3c24-625b-47ef-9338-4c1991f259b2" />
 # Mapeo de requisitos a casos de uso y prioridad
 Tal y como hemos puesto en nuestros supuestos, cada requisitos será un caso de uso (1:1). Estos tendrán un nivel de prioridad del 1 al 10, siendo 1 la máxima y 10 la mínima asignado de acuerdo a 3 reglas:
 - 1º - Qué tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependencia de este se les dará mayor prioridad).
