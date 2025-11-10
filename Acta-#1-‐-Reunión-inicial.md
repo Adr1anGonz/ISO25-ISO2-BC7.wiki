@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%231-%E2%80%90-Reuni%C3%B3n-inicial)
 ---
-# #1 - Reunión inicial - 15/10/25
+# #1 - Reunión inicial
 ## Fecha y hora
 15 de octubre de 2025, de 10:00 a 11:30
 ## Asistentes
