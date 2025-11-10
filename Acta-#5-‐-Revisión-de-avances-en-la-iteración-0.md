@@ -16,7 +16,7 @@ Al haber asignado la creación de estos documentos a varios miembros, hemos pues
 El equipo ha acordado añadir estos supuestos:
 - La fecha de inicio del proyecto es la fecha de la primera reunión realizada.
 - En el PUD, las horas extras se repartirán de manera equitativa entre todos los miembros.
-### 3. Mejoras en el documento de gestión de calidad
+### 3. Mejoras en los anexos de planificación y gestión de calidad
 Se deberá añadir un apartado en el documento analizando cómo afecta la calidad al proyecto, además de añadir una versión final en la que se implemente.
 Además, hemos decidido en base a una estimación de proyectos de la vida real que el tiempo total necesario será un 15% del total para la gestión de calidad. Para implementarlo se harán cuatro iteraciones en la que cada una será un 25% del tiempo total de calidad.
 ### 4. Decisiones tomadas en el PUD
@@ -27,5 +27,7 @@ No hemos encontrado dudas.
 No hemos localizado errores cometidos desde la última reunión.
 ## Próximas tareas
 - Terminar la gestión de la configuración con el versionado.
+- Terminar documento de gestión de calidad con las tareas acordadas en el punto 3
 - Añadir supuestos nuevos a la wiki y al anexo de la justificación de la planificación.
 - Crear una página en la wiki para documentar la próxima entrega del hito 1.
+- Continuar revisando más aspectos de GitHub para organizar y asignar correctamente los issues (labels, milestones...)
