@@ -18,7 +18,8 @@ Aprovechando que estamos con nuestro profesor de teoría, hemos consultado las s
 - Revisión de nuestros roles creados, por si faltaba o sobraba alguno.
 ### 2. Diagrama de Casos de uso
 Hemos mostrado el siguiente diagrama para que Moisés le echara un vistazo rápido.
-![Diagrama CDU v1](<img width="2069" height="1310" alt="Diagrama CDU v1" src="https://github.com/user-attachments/assets/acda4779-2434-4e20-85fa-9b27fdbe1e0d" />)
+<img width="2069" height="1310" alt="Diagrama CDU v1" src="https://github.com/user-attachments/assets/f28308dc-2c8e-44cd-bad2-2271542d4887" />
+
 ## Dudas
 Tras esta reunión, Moisés nos ha resuelto todas las dudas mencionadas anteriormente.
 ## Errores cometidos hasta la fecha
