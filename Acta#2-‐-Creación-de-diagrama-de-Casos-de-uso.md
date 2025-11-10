@@ -1,4 +1,4 @@
-#### 0.1.1.1. [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta%232-%E2%80%90-Creaci%C3%B3n-de-diagrama-de-Casos-de-uso)
+#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Acta #1 - Reunión inicial](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta%232-%E2%80%90-Creaci%C3%B3n-de-diagrama-de-Casos-de-uso)
 ---
 # #2 - Creación de diagrama de Casos de uso
 ## Fecha y hora
