@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n)
 ---
-# 1. Índice
+# Índice
 
 | ID acta |                                                                             Título                                                                             |  Fecha   |
 | :-----: | :------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------: |
