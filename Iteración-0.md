@@ -168,7 +168,10 @@ Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado 
 	- Diego Oliver
 	- Raúl Grey
 - Especialistas en pruebas:
-	- Todos los miembros
+	- Asier Lizcano
+	- José Díaz
+	- Adrián González
+	- Miguel Cruz
 # Gestión de configuración
 
 # Gestión de calidad
