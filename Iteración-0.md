@@ -160,9 +160,9 @@ Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y 
 Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado una especialidad:
 - Especialistas en requisitos y análisis:
 	- Asier Lizcano
-	- Adrián González
-- Especialistas en diseño:
 	- José Díaz
+- Especialistas en diseño:
+	- Adrián González
 	- Miguel Cruz
 - Especialistas en implementación:
 	- Diego Oliver
