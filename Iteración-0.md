@@ -100,6 +100,10 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 # Diagrama de casos de uso
 
 <img width="614" height="653" alt="Diagrama CDU v2" src="https://github.com/user-attachments/assets/f83b3c24-625b-47ef-9338-4c1991f259b2" />
+
+
+
+---
 # Mapeo de requisitos a casos de uso y prioridad
 Tal y como hemos puesto en nuestros supuestos, cada requisitos será un caso de uso (1:1). Estos tendrán un nivel de prioridad del 1 al 10, siendo 1 la máxima y 10 la mínima asignado de acuerdo a 3 reglas:
 - 1º - Qué tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependencia de este se les dará mayor prioridad).
