@@ -178,7 +178,7 @@ Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado 
 ## Reparto de horas y planificación
 Para el reparto de horas por iteración, lo hemos hecho con el fin de que todos los miembros tengan una carga de trabajo lo más parecida posible. Esta es la iteración 1, la cual tomaremos como ejemplo:
 
-foto it1
+<img width="365" height="210" alt="it1" src="https://github.com/user-attachments/assets/e3c06f6c-329a-409e-b54e-2f2ca872a4d2" />
 
 
 
@@ -186,16 +186,10 @@ Cada tabla contiene en las filas de RRHH a cada individuo que puede trabajar en 
 Por otra parte, abajo existe un desglose con:
 - **Total de horas:** es la suma de las horas que emplean todos los individuos en cada sección.
 - **Total de coste:** es el coste de realizar dicha iteración, su valor se obtiene de multiplicar las horas por lo que cobran nuestros empleados.
-- **Agenda:** que se divide en dos valores, el número de días y el total de horas para completar la iteración (teniendo en cuenta que paralelizamos el trabajo, siendo este valor la suma de la mayor inversión de horas de cada fase, es decir, la fase que más horas nos lleve). En cuanto al número de días, son los días que se tardaría en realizar esas horas teniendo en cuenta que hacemos 40 horas/semana a 8 al día y como no podemos empezar un RF el mismo día que se termina otro se redondea a la alza el número resultante.
-- **Sobrecoste:** representa el dinero que se invierta en pagar horas extra.
+- **Agenda:** que se divide en dos valores, el número de días y el total de horas para completar la iteración (teniendo en cuenta que paralelizamos el trabajo, siendo este valor la suma de la mayor inversión de horas de cada fase, es decir, la fase que más horas nos lleve). En cuanto al número de días, son los días que se tardaría en realizar esas horas teniendo en cuenta que hacemos 40 horas/semana a 8 al día y como no podemos empezar un RF el mismo día que se termina otro se redondea al alza el número resultante.
+- **Sobrecoste:** indica el dinero que se gasta en pagar horas extra.
 
-Según todo lo planteado la tabla final queda así:
-
-fotos tabla completa
-
-
-
-_Todas estas tablas pueden encontrarse en el [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)_
+_Toda la planificación e iteraciones se encuentra en [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)_
 # Cálculo de costes del proyecto
 Tras realizar la planificación, obtenemos el siguiente resultado en cuanto a costes:
 
