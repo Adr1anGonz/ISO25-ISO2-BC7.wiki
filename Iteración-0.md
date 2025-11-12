@@ -17,7 +17,7 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 - Asumimos que el coste por hora es equitativo para todos y al ser desarrolladores inexpertos será de 12€ a la hora.
 - Asumimos una jornada laboral de 40 horas a la semana por miembro del equipo (8 al día). El equipo puede realizar horas extras (pagándose a 24€ cada hora) si es con el fin de evitar que queden horas de esfuerzo sueltas antes de finalizar un caso de uso, lo que ralentizaría el proyecto por tener que hacer solo esas horas el día siguiente.
 - Para la planificación, no se trabajará los fines de semana (sábados y domingos) ni los días festivos. En caso de que el desarrollo se extienda, los empleados no trabajarán en periodo vacacional (del 20 de diciembre al 9 de enero ambos incluidos).
-- Los días de reunión tampoco se podrá avanzar en el proyecto (con una excepción que mencionamos al final del párrafo). Las reuniones tendrán una duración variable según los temas a tratar y las dudas o desacuerdos del equipo, siendo el coste por reunión de 10€ por cada hora y participante. Este coste se duplica si el equipo tuviera que reunirse durante un fin de semana o festivo. Las reuniones que tengan lugar a partir del 14 de noviembre, serán complementarias a las iteraciones del proyecto, computándose como horas extra (24€ cada hora). Debido a que se desconoce cuantas reuniones se harán posteriores a ese día, supondremos, para realizar un presupuesto, que: 
+- Los días de reunión tampoco se podrá avanzar en el proyecto (con una excepción que mencionamos más adelante del párrafo). Las reuniones tendrán una duración variable según los temas a tratar y las dudas o desacuerdos del equipo, siendo el coste por reunión de 10€ por cada hora y participante. Este coste se duplica si el equipo tuviera que reunirse durante un fin de semana o festivo. Las reuniones que tengan lugar a partir del 14 de noviembre, serán complementarias a las iteraciones del proyecto, computándose como horas extra (24€ cada hora). Debido a que se desconoce cuantas reuniones se harán posteriores a ese día, supondremos, para realizar un presupuesto, que: 
 	- Se harán 8 reuniones más.
 	- Que en todas las reuniones participarán todos los miembros.
 	- Que todas las reuniones serán de 2 horas.
@@ -125,39 +125,39 @@ La justificación completa de la prioridad asignada a cada caso de uso, así com
 
 Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y esfuerzos:
 
-| ID Requisito | Caso de uso | Prioridad | Requisitos | Análisis | Diseño | Implementación | Pruebas |
-| :----------: | :---------: | :-------: | ---------- | -------- | ------ | :------------: | :-----: |
-|     RF1      |     CU1     |     4     |            |          |        |                |         |
-|     RF2      |     CU2     |     6     |            |          |        |                |         |
-|     RF3      |     CU3     |     4     |            |          |        |                |         |
-|     RF4      |     CU4     |     5     |            |          |        |                |         |
-|     RF5      |     CU5     |    10     |            |          |        |                |         |
-|     RF6      |     CU6     |     3     |            |          |        |                |         |
-|     RF7      |     CU7     |     8     |            |          |        |                |         |
-|     RF8      |     CU8     |     5     |            |          |        |                |         |
-|     RF9      |     CU9     |     4     |            |          |        |                |         |
-|     RF10     |    CU10     |     7     |            |          |        |                |         |
-|     RF11     |    CU11     |     6     |            |          |        |                |         |
-|     RF12     |    CU12     |     5     |            |          |        |                |         |
-|     RF13     |    CU13     |     4     |            |          |        |                |         |
-|     RF14     |    CU14     |     6     |            |          |        |                |         |
-|     RF15     |    CU15     |     9     |            |          |        |                |         |
-|     RF16     |    CU16     |     3     |            |          |        |                |         |
-|     RF17     |    CU17     |     7     |            |          |        |                |         |
-|     RF18     |    CU18     |     2     |            |          |        |                |         |
-|     RF19     |    CU19     |     3     |            |          |        |                |         |
-|     RF20     |    CU20     |     2     |            |          |        |                |         |
-|     RF21     |    CU21     |     3     |            |          |        |                |         |
-|     RF22     |    CU22     |     4     |            |          |        |                |         |
-|     RF23     |    CU23     |     4     |            |          |        |                |         |
-|     RF24     |    CU24     |     5     |            |          |        |                |         |
-|     RF25     |    CU25     |     2     |            |          |        |                |         |
-|     RF26     |    CU26     |     2     |            |          |        |                |         |
-|     RF27     |    CU27     |     5     |            |          |        |                |         |
-|     RF28     |    CU28     |     3     |            |          |        |                |         |
-|     RF29     |    CU29     |     1     |            |          |        |                |         |
-|     RF30     |    CU30     |     4     |            |          |        |                |         |
-|     RF31     |    CU31     |     1     |            |          |        |                |         |
+| ID Requisito | Caso de uso | Prioridad | Horas totales | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+|:------------:|:-----------:|:---------:|:-------------:|:----------:|:--------:|:------:|:--------------:|:-------:|
+|     RF1      |     CU1     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF2      |     CU2     |     6     |      15       |     1      |    2     |   4    |       5        |    3    |
+|     RF3      |     CU3     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF4      |     CU4     |     5     |      18       |     1      |    3     |   5    |       6        |    4    |
+|     RF5      |     CU5     |    10     |       9       |     1      |    1     |   2    |       3        |    2    |
+|     RF6      |     CU6     |     3     |      30       |     2      |    5     |   8    |       11       |    6    |
+|     RF7      |     CU7     |     8     |     11,25     |     1      |    2     |   3    |       4        |    2    |
+|     RF8      |     CU8     |     5     |      18       |     1      |    3     |   5    |       6        |    4    |
+|     RF9      |     CU9     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF10     |    CU10     |     7     |     11,86     |     1      |    2     |   3    |       5        |    3    |
+|     RF11     |    CU11     |     6     |      15       |     1      |    2     |   4    |       5        |    3    |
+|     RF12     |    CU12     |     5     |      18       |     1      |    3     |   5    |       6        |    4    |
+|     RF13     |    CU13     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF14     |    CU14     |     6     |      15       |     1      |    2     |   4    |       5        |    3    |
+|     RF15     |    CU15     |     9     |      10       |     1      |    2     |   3    |       4        |    2    |
+|     RF16     |    CU16     |     3     |      30       |     2      |    5     |   8    |       11       |    6    |
+|     RF17     |    CU17     |     7     |     12,86     |     1      |    2     |   3    |       5        |    3    |
+|     RF18     |    CU18     |     2     |      45       |     2      |    7     |   11   |       16       |    9    |
+|     RF19     |    CU19     |     3     |      30       |     2      |    5     |   8    |       11       |    6    |
+|     RF20     |    CU20     |     2     |      45       |     2      |    7     |   11   |       16       |    9    |
+|     RF21     |    CU21     |     3     |      30       |     2      |    5     |   8    |       11       |    6    |
+|     RF22     |    CU22     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF23     |    CU23     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF24     |    CU24     |     5     |      18       |     1      |    3     |   5    |       6        |    4    |
+|     RF25     |    CU25     |     2     |      45       |     2      |    7     |   11   |       16       |    9    |
+|     RF26     |    CU26     |     2     |      45       |     2      |    7     |   11   |       16       |    9    |
+|     RF27     |    CU27     |     5     |      18       |     1      |    3     |   5    |       6        |    4    |
+|     RF28     |    CU28     |     3     |      30       |     2      |    5     |   8    |       11       |    6    |
+|     RF29     |    CU29     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
+|     RF30     |    CU30     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
+|     RF31     |    CU31     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
 
 # Agenda del proyecto
 ## Composición del equipo
