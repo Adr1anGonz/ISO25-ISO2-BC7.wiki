@@ -207,7 +207,8 @@ _Este cálculo de horas y coste incluye también el coste de realizar la Gestió
 # Agenda del proyecto
 Tras el reparto de horas y el cálculo de costes, así quedaría nuestra agenda para el desarrollo del proyecto:
 
-foto agenda
+<img width="679" height="441" alt="Agenda" src="https://github.com/user-attachments/assets/52abf891-ded0-4577-a92f-e202d4369b55" />
+
 
 
 
