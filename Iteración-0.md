@@ -158,8 +158,7 @@ Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y 
 |     RF29     |    CU29     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
 |     RF30     |    CU30     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
 |     RF31     |    CU31     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
-
-# Agenda del proyecto
+# Equipo, reparto de horas y planificación de iteraciones
 ## Composición del equipo
 Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado una especialidad:
 - Especialistas en requisitos y análisis:
@@ -176,6 +175,88 @@ Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado 
 	- José Díaz
 	- Adrián González
 	- Miguel Cruz
+## Reparto de horas y planificación
+Para el reparto de horas por iteración, lo hemos hecho con el fin de que todos los miembros tengan una carga de trabajo lo más parecida posible. Esta es la iteración 1, la cual tomaremos como ejemplo:
+
+foto it1
+
+
+
+Cada tabla contiene en las filas de RRHH a cada individuo que puede trabajar en el PUD, las columnas representan la carga de horas de requisitos, análisis, diseño, implementación y pruebas respectivamente, el número que hay en la celda de intersección entre estos dos parámetros es el número de horas que cada individuo emplea durante la implementación de un requisito concreto.
+Por otra parte, abajo existe un desglose con:
+- **Total de horas:** es la suma de las horas que emplean todos los individuos en cada sección.
+- **Total de coste:** es el coste de realizar dicha iteración, su valor se obtiene de multiplicar las horas por lo que cobran nuestros empleados.
+- **Agenda:** que se divide en dos valores, el número de días y el total de horas para completar la iteración (teniendo en cuenta que paralelizamos el trabajo, siendo este valor la suma de la mayor inversión de horas de cada fase, es decir, la fase que más horas nos lleve). En cuanto al número de días, son los días que se tardaría en realizar esas horas teniendo en cuenta que hacemos 40 horas/semana a 8 al día y como no podemos empezar un RF el mismo día que se termina otro se redondea a la alza el número resultante.
+- **Sobrecoste:** representa el dinero que se invierta en pagar horas extra.
+
+Según todo lo planteado la tabla final queda así:
+
+fotos tabla completa
+
+
+
+_Todas estas tablas pueden encontrarse en el [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)_
+# Cálculo de costes del proyecto
+Tras realizar la planificación, obtenemos el siguiente resultado en cuanto a costes:
+
+foto tabla costes
+
+
+
+_Este cálculo de horas y coste incluye también el coste de realizar la Gestión de Calidad además del dinero que se invierte en la fase de inicio y final._
+# Agenda del proyecto
+Tras el reparto de horas y el cálculo de costes, así quedaría nuestra agenda para el desarrollo del proyecto:
+
+foto agenda
+
+
+
+---
 # Gestión de configuración
 
+---
 # Gestión de calidad
+## Características seleccionadas
+A continuación, explicaremos las 4 características que hemos considerado más adecuadas a nuestro proyecto. Estas son seguridad, fiabilidad, usabilidad y compatibilidad.
+### Seguridad
+Esta característica es fundamental en un sistema de gestión bibliotecaria universitaria, ya que maneja información sensible de los usuarios (datos personales, historiales de préstamos, solicitudes, recursos electrónicos, etc.). La seguridad garantiza que los datos estén protegidos y solo sean accesibles por las personas o roles autorizados (estudiantes, docentes, bibliotecarios o administradores). Para conseguirlo, se implementarán los siguientes principios:
+- **Confidencialidad:** los datos solo podrán ser accedidos por usuarios autenticados y con permisos adecuados.
+- **Integridad:** los datos no podrán ser modificados de forma indebida ni corrompidos durante las operaciones de préstamo o devolución.
+- **Autenticidad:** el sistema validará la identidad de los usuarios mediante inicio de sesión único (SSO) de la UCLM.
+- **Contabilidad:** todas las acciones quedarán registradas (auditorías, logs de acceso, historial de operaciones).
+
+Esta característica de calidad es clave para cumplir normativas de protección de datos y mantener la confianza de los usuarios en el sistema universitario.
+### Fiabilidad
+La fiabilidad es esencial porque el sistema se usará constantemente por cientos de personas. No puede permitirse errores que provoquen pérdida de información o bloqueos en las reservas o préstamos. Para ello se trabajará en varios aspectos:
+- **Madurez:** el sistema se someterá a pruebas exhaustivas antes del despliegue.
+- **Disponibilidad:** el servicio debe estar siempre operativo; por ejemplo, ante el fallo de un servidor, otro debe seguir ofreciendo acceso.
+- **Tolerancia a fallos:** si ocurre un error (por ejemplo, al acceder a la base de datos), el sistema deberá gestionarlo sin detener la ejecución.
+- **Capacidad de recuperación:** se incluirán copias de seguridad automáticas y opciones de restauración de datos.
+
+Una alta fiabilidad mejora la experiencia del usuario, refuerza la imagen de profesionalidad del sistema y reduce los costes de mantenimiento.
+### Usabilidad
+De poco serviría un sistema fiable y seguro si sus usuarios no saben usarlo. En este proyecto, hay distintos tipos de usuarios (estudiantes, docentes, bibliotecarios, administradores), por lo que la usabilidad es esencial para que todos puedan utilizar la aplicación con facilidad, sin necesidad de formación extensa. Se aplicarán los siguientes principios:
+- **Aprendibilidad:** la interfaz debe ser intuitiva, con menús claros y accesos personalizados según el rol.
+- **Operabilidad:** el usuario podrá realizar sus tareas (buscar, reservar, renovar, dar de alta registros) de forma rápida y eficaz.
+- **Protección contra errores de usuario:** si un usuario comete un error (por ejemplo, intenta reservar un libro no disponible), el sistema le informará sin interrumpir la ejecución.
+- **Estética de la interfaz y accesibilidad:** el diseño será visualmente agradable, con colores y elementos claros, y accesible para todo tipo de usuarios, incluyendo personas con limitaciones.
+
+Una buena usabilidad reduce errores, mejora la satisfacción del usuario y facilita la adopción del sistema por toda la comunidad universitaria.
+### Compatibilidad
+El proyecto exige que el sistema se integre con otros servicios de la universidad (por ejemplo, el SSO, las bases de datos de alumnos y profesores, o sistemas académicos). Además, debe poder ejecutarse desde distintos entornos (web, móvil, escritorio).  Por tanto, esta característica se centrará en dos aspectos:
+- **Interoperabilidad:** el sistema podrá intercambiar información con otros sistemas universitarios (p. ej., el sistema académico o de inventario).
+- **Coexistencia:** el sistema podrá ejecutarse junto con otros servicios o aplicaciones sin conflictos, compartiendo el mismo entorno tecnológico.
+
+La compatibilidad mejora la escalabilidad y facilita el mantenimiento, permitiendo que el sistema pueda crecer o integrarse con nuevas plataformas en el futuro.
+## ¿Cómo afecta esto a la planificación del proyecto?
+### Seguridad
+#### Problemas, mejoras y soluciones
+Implementar seguridad robusta afecta directamente al tiempo de desarrollo y pruebas. Añadir autenticación mediante el SSO institucional, cifrado de datos y trazabilidad de accesos requiere tiempo adicional en las iteraciones de análisis y diseño. Sin embargo, mejora la confianza del sistema, evita vulnerabilidades y garantiza el cumplimiento legal. 
+Además, este esfuerzo en implementar una buena seguridad puede ralentizar la usabilidad (p. ej., múltiples autenticaciones). Para equilibrarlo, se plantea usar un SSO centralizado y mantener sesiones persistentes según el rol, de forma que el usuario no tenga que autenticarse repetidamente. Además, la seguridad puede elevar costes, pero estos se compensan evitando incidencias legales o brechas de datos.
+#### Impacto en la planificación
+Se deberán destinar iteraciones específicas a la configuración de seguridad y validación. El equipo deberá incluir tareas de testing de penetración o simulación de ataques básicos para comprobar robustez.
+#### Nuevos requisitos no funcionales
+- Gestión de usuarios y roles con autenticación integrada al SSO.
+- Cifrado de contraseñas y datos sensibles en tránsito (HTTPS) y en reposo.
+- Sistema de logs y auditorías con posibilidad de exportar registros.
+- Control de acceso a recursos mediante autorización por rol.
