@@ -331,4 +331,4 @@ A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas
 |   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
 | Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
 
-_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Gestión de calidad]([Anexo - Gestión de calidad.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCmQ_BPC9p_ToqIKfxL-XlFAVJPY1YizTnV1GVLFT-i8YE?e=DqDquY))_
+_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Anexo - Gestión de calidad.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCmQ_BPC9p_ToqIKfxL-XlFAVJPY1YizTnV1GVLFT-i8YE?e=DqDquY)_
