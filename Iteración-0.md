@@ -319,7 +319,7 @@ De esta forma, el trabajo de calidad estará distribuido uniformemente a lo larg
 ### Tablas de esfuerzo y distribución de hora
 A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas, donde se reflejan las métricas, pesos y tiempos asignados a cada una de las características de calidad seleccionadas.
 
-<img width="1300" height="181" alt="Captura de pantalla 2025-11-13 a las 12 30 06" src="https://github.com/user-attachments/assets/2e27751c-1c0f-4464-9802-e8d376b31a6f" />
+<img width="1300" height="165" alt="Captura de pantalla 2025-11-13 a las 12 30 06" src="https://github.com/user-attachments/assets/2e27751c-1c0f-4464-9802-e8d376b31a6f" />
 
 
 
