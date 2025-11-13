@@ -193,11 +193,12 @@ _Toda la planificación e iteraciones se encuentra en [Anexo - Cálculo planific
 # Cálculo de costes del proyecto
 Tras realizar la planificación, obtenemos el siguiente resultado en cuanto a costes:
 
-foto tabla costes
+<img width="213" height="136" alt="Captura de pantalla 2025-11-13 a las 11 59 52" src="https://github.com/user-attachments/assets/465fadeb-5ae3-4dcc-a017-78b684ab26f1" />
 
 
 
-_Este cálculo de horas y coste incluye también el coste de realizar la Gestión de Calidad además del dinero que se invierte en la fase de inicio y final._
+
+_Este cálculo de horas y coste incluye también el coste de realizar la Gestión de Calidad y reuniones, además del dinero que se invierte en la fase de inicio y final._
 # Agenda del proyecto
 Tras el reparto de horas y el cálculo de costes, así quedaría nuestra agenda para el desarrollo del proyecto:
 
