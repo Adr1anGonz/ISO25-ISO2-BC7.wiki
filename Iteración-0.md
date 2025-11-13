@@ -136,7 +136,7 @@ Además, las horas se repartirán de acuerdo con las siguientes proporciones:
 - Pruebas = 20%
 
 La justificación completa de la prioridad asignada a cada caso de uso, así como los cálculos, tablas y hojas de cálculo empleadas para la estimación del esfuerzo y la creación de la planificación se encuentran en estos documentos:
-- [Anexo - Planificación.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQBq9iSZ3wVkS6m6BddOhulwAbspjlaAyNPt6uUwmybu2jc?e=hxoyaG)
+- [Anexo - Planificación](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQAOmzUI3_aTT5-oiOo7f-J3AfJwOkQSkg5ubSUvZo9eocw?e=nN3LLC)
 - [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)
 
 Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y esfuerzos:
@@ -333,4 +333,4 @@ A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas
 |   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
 | Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
 
-_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Anexo - Gestión de calidad.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCmQ_BPC9p_ToqIKfxL-XlFAVJPY1YizTnV1GVLFT-i8YE?e=DqDquY)_
+_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Anexo - Gestión de calidad](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCAMLgzz4NuSYqWDreYtV9FAa0nbblBq5Cb6VNFrLmSlOw?e=kS5MgT)
