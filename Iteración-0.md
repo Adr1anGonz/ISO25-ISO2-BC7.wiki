@@ -316,7 +316,7 @@ Para implementarlo de forma estructurada, se realizarán cuatro iteraciones, en 
 4. Iteración 4 → Compatibilidad
 
 De esta forma, el trabajo de calidad estará distribuido uniformemente a lo largo del ciclo de vida del sistema, manteniendo el principio de mejora continua que caracteriza al PUD.
-### Tablas de esfuerzo y distribución de hora
+### Tablas de esfuerzo y distribución de horas
 A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas, donde se reflejan las métricas, pesos y tiempos asignados a cada una de las características de calidad seleccionadas.
 
 <img width="1300" height="165" alt="Captura de pantalla 2025-11-13 a las 12 30 06" src="https://github.com/user-attachments/assets/2e27751c-1c0f-4464-9802-e8d376b31a6f" />
@@ -330,3 +330,5 @@ A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas
 |   Fiabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
 |   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
 | Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
+
+_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Gestión de calidad]([Anexo - Gestión de calidad.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCmQ_BPC9p_ToqIKfxL-XlFAVJPY1YizTnV1GVLFT-i8YE?e=DqDquY))_
