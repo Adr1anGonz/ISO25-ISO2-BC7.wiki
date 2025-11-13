@@ -199,6 +199,8 @@ Tras realizar la planificación, obtenemos el siguiente resultado en cuanto a co
 
 
 _Este cálculo de horas y coste incluye también el coste de realizar la Gestión de Calidad y reuniones, además del dinero que se invierte en la fase de inicio y final._
+
+_Para ver los costes en mayor detalle, consultar [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)_
 # Agenda del proyecto
 Tras el reparto de horas y el cálculo de costes, así quedaría nuestra agenda para el desarrollo del proyecto:
 
