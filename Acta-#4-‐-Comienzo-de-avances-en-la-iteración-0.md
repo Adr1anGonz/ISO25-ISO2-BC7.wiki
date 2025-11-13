@@ -17,12 +17,10 @@ A raíz de la explicación de Moisés en la tutoría, los responsables en docume
 Tras la explicación del punto anterior, José y Asier notifican al resto que han comenzado a añadir las tareas que el equipo debe completar en forma de issues. Es a partir de aquí que se verán creados todos los issues. Además recalcamos que sólo pueden cerrarlos las personas que se hayan encargado de llevarlos a cabo.
 ### 3. Reasignación del los roles del equipo
 Tras la aclaración por parte de Moisés en la reunión anterior y estando todos reunidos en esta, hemos reasignado los roles de manera que sean por proceso, quedando estos de la siguiente forma:
-- Coordinador general / enlace con el profesor-> Adrián González
-- Responsables de Documentación / Wiki-> Asier Lizcano y José Díaz
-- Responsable de Planificación y Costes-> Diego Oliver
-- Responsables de diagramas (UML / Visual Paradigm) -> Miguel Cruz y José Díaz
-- Responsables de Configuración (Github) -> Diego Oliver y Adrián González
-- Responsable de Maven / Planificación_> Raul Grey
+- Coordinador general: Adrián González
+- Secretario: José Díaz-Malaguilla Serrano de la Cruz
+- Expertos en Git: Diego Oliver y Asier Lizcano
+- Expertos en Maven: Miguel Cruz y Raúl Grey
 ### 4. Avances en el PUD
 No hemos podido realizar avances por exámenes y tareas de otras asignaturas, pero vamos a darle prioridad total a esta tarea.
 ### 5. Próximas reuniones
