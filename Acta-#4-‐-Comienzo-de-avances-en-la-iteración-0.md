@@ -16,7 +16,7 @@ A raíz de la explicación de Moisés en la tutoría, los responsables en docume
 ### 2. Avances en la documentación del proyecto
 Tras la explicación del punto anterior, José y Asier notifican al resto que han comenzado a añadir las tareas que el equipo debe completar en forma de issues. Es a partir de aquí que se verán creados todos los issues. Además recalcamos que sólo pueden cerrarlos las personas que se hayan encargado de llevarlos a cabo.
 ### 3. Reasignación del los roles del equipo
-Tras la aclaración por parte de Moisés en la reunión anterior y estando todos reunidos en esta, hemos reasignado los roles de manera que sean por proceso, quedando estos de la siguiente forma:
+Tras la aclaración por parte de Moisés en la reunión anterior y estando todos reunidos en esta, hemos reasignado del equipo:
 - Coordinador general: Adrián González
 - Secretario: José Díaz-Malaguilla Serrano de la Cruz
 - Expertos en Git: Diego Oliver y Asier Lizcano
