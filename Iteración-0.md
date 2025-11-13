@@ -158,6 +158,17 @@ Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y 
 |     RF29     |    CU29     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
 |     RF30     |    CU30     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
 |     RF31     |    CU31     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
+_Nota: Las totales no es igual a la suma de horas de requisitos, análisis, diseño, implementación y pruebas. Esto se debe a que horas totales está calculado mediante nuestra fórmula y las partes del PUD están calculadas mediante un porcentaje redondeado. A efectos prácticos para realizar el reparto de horas, asumimos que el cómputo real y total de horas es el de la suma de análisis, diseño, implementación y pruebas y las horas de dichas secciones son correctas y válidas._
+
+En cuanto al reparto de horas para implementar la gestión de calidad, el resultado es el siguiente:
+
+|    Aspecto     | Horas totales | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+| :------------: | :-----------: | :--------: | :------: | :----: | :------------: | :-----: |
+|   Seguridad    |      133      |     7      |    20    |   33   |       47       |   27    |
+|   Fiabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
+|   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
+| Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
+
 # Equipo, reparto de horas y planificación de iteraciones
 ## Composición del equipo
 Nuestro equipo está formado por 6 integrantes, a los cuales se les ha asignado una especialidad:
