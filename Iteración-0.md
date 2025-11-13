@@ -90,13 +90,21 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 
 ## Requisitos no funcionales
 
-|  ID  |               Nombre               | Descripción                                                                                                                     |
-| :--: | :--------------------------------: | ------------------------------------------------------------------------------------------------------------------------------- |
-| RNF1 | Compatibilidad e interoperabilidad | La aplicación debe integrarse fácilmente con otros servicios de la universidad (SSO, sistemas de gestión, etc.).                |
-| RNF2 |            Arquitectura            | El sistema debe tener una arquitectura cliente-servidor.                                                                        |
+|  ID  |               Nombre               |                                                           Descripción                                                           |
+|:----:|:----------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
+| RNF1 | Compatibilidad e interoperabilidad |        La aplicación debe integrarse fácilmente con otros servicios de la universidad (SSO, sistemas de gestión, etc.).         |
+| RNF2 |            Arquitectura            |                                    El sistema debe tener una arquitectura cliente-servidor.                                     |
 | RNF3 |            Portabilidad            | Debe poder ejecutarse en distintos sistemas operativos (Windows, Linux, Mac, Android, iPhoneOS, iPadOS) y accederse por la web. |
-| RNF4 |           Accesibilidad            | Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                                                |
-| RNF5 |           Mantenibilidad           | El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                                                       |
+| RNF4 |           Accesibilidad            |                        Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                         |
+| RNF5 |           Mantenibilidad           |                            El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                            |
+### Requisitos no funcionales tras gestión de calidad
+
+| ID  | Nombre | Descripción |
+|:---:|:------:|:-----------:|
+|     |        |             |
+
+
+_Para más detalles y justificación de ellos, consultar más abajo en [Gestión de calidad](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0#gesti%C3%B3n-de-calidad)_
 # Diagrama de casos de uso
 
 <img width="614" height="653" alt="Diagrama CDU v2" src="https://github.com/user-attachments/assets/f83b3c24-625b-47ef-9338-4c1991f259b2" />
@@ -158,16 +166,8 @@ Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y 
 |     RF29     |    CU29     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
 |     RF30     |    CU30     |     4     |     22,5      |     1      |    3     |   6    |       8        |    5    |
 |     RF31     |    CU31     |     1     |      90       |     5      |    14    |   23   |       32       |   18    |
+
 _Nota: Las totales no es igual a la suma de horas de requisitos, análisis, diseño, implementación y pruebas. Esto se debe a que horas totales está calculado mediante nuestra fórmula y las partes del PUD están calculadas mediante un porcentaje redondeado. A efectos prácticos para realizar el reparto de horas, asumimos que el cómputo real y total de horas es el de la suma de análisis, diseño, implementación y pruebas y las horas de dichas secciones son correctas y válidas._
-
-En cuanto al reparto de horas para implementar la gestión de calidad, el resultado es el siguiente:
-
-|    Aspecto     | Horas totales | Requisitos | Análisis | Diseño | Implementación | Pruebas |
-| :------------: | :-----------: | :--------: | :------: | :----: | :------------: | :-----: |
-|   Seguridad    |      133      |     7      |    20    |   33   |       47       |   27    |
-|   Fiabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
-|   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
-| Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
 
 # Equipo, reparto de horas y planificación de iteraciones
 ## Composición del equipo
@@ -260,8 +260,7 @@ La compatibilidad mejora la escalabilidad y facilita el mantenimiento, permitien
 ## ¿Cómo afecta esto a la planificación del proyecto?
 ### Seguridad
 #### Problemas, mejoras y soluciones
-Implementar seguridad robusta afecta directamente al tiempo de desarrollo y pruebas. Añadir autenticación mediante el SSO institucional, cifrado de datos y trazabilidad de accesos requiere tiempo adicional en las iteraciones de análisis y diseño. Sin embargo, mejora la confianza del sistema, evita vulnerabilidades y garantiza el cumplimiento legal. 
-Además, este esfuerzo en implementar una buena seguridad puede ralentizar la usabilidad (p. ej., múltiples autenticaciones). Para equilibrarlo, se plantea usar un SSO centralizado y mantener sesiones persistentes según el rol, de forma que el usuario no tenga que autenticarse repetidamente. Además, la seguridad puede elevar costes, pero estos se compensan evitando incidencias legales o brechas de datos.
+Implementar seguridad robusta afecta directamente al tiempo de desarrollo y pruebas. Añadir autenticación mediante el SSO institucional, cifrado de datos y trazabilidad de accesos requiere tiempo adicional en las iteraciones de análisis y diseño. Sin embargo, mejora la confianza del sistema, evita vulnerabilidades y garantiza el cumplimiento legal.  Además, este esfuerzo en implementar una buena seguridad puede ralentizar la usabilidad (p. ej., múltiples autenticaciones). Para equilibrarlo, se plantea usar un SSO centralizado y mantener sesiones persistentes según el rol, de forma que el usuario no tenga que autenticarse repetidamente. Además, la seguridad puede elevar costes, pero estos se compensan evitando incidencias legales o brechas de datos.
 #### Impacto en la planificación
 Se deberán destinar iteraciones específicas a la configuración de seguridad y validación. El equipo deberá incluir tareas de testing de penetración o simulación de ataques básicos para comprobar robustez.
 #### Nuevos requisitos no funcionales
@@ -269,3 +268,65 @@ Se deberán destinar iteraciones específicas a la configuración de seguridad y
 - Cifrado de contraseñas y datos sensibles en tránsito (HTTPS) y en reposo.
 - Sistema de logs y auditorías con posibilidad de exportar registros.
 - Control de acceso a recursos mediante autorización por rol.
+### Fiabilidad
+#### Problemas, mejoras y soluciones
+La fiabilidad exige una infraestructura estable y mecanismos de respaldo, lo cual incrementa los recursos necesarios (almacenamiento, servidores o servicios en la nube). Sin embargo, reduce las interrupciones y mejora la satisfacción de los usuarios, que confían en un servicio disponible y predecible. El coste y tiempo adicional podrían afectar a la entrega final. Para mitigar esto, se priorizarán los mecanismos más críticos de fiabilidad (por ejemplo, copias de seguridad y recuperación básica) y se documentará la ampliación futura en el plan de mantenimiento.
+#### Impacto en la planificación
+Se requerirá reservar una parte del calendario de desarrollo (en torno al 10–15% del tiempo total de la fase de implementación) para crear scripts de respaldo y validaciones automáticas. También habrá que planificar pruebas de estrés y recuperación dentro de las pruebas finales del sistema.
+#### Nuevos requisitos no funcionales
+- Copias de seguridad automáticas diarias de la base de datos.
+- Sistema de restauración de datos ante errores.
+- Logs de eventos y alertas ante fallos críticos.
+- Monitoreo en tiempo real del estado del servidor y base de datos.
+### Usabilidad
+#### Problemas, mejoras y soluciones
+Diseñar una interfaz personalizada para cada tipo de usuario puede aumentar el trabajo de diseño y las iteraciones de pruebas. No obstante, un sistema fácil de usar reduce errores y llamadas de soporte, y mejora la aceptación general del sistema. Además, puede chocar con la seguridad, ya que la personalización por roles exige filtrar funcionalidades visibles. Se resolverá mediante control dinámico de permisos: la interfaz mostrará u ocultará opciones según el perfil autenticado, evitando duplicar pantallas o código.
+#### Impacto en la planificación
+Durante la fase de diseño se deberán crear prototipos visuales (mockups) y validarlos antes de codificar. En la fase de pruebas se deberán incluir tests de interfaz y feedback de usuarios piloto. Esto puede extender la fase de elaboración, pero garantiza una mejor experiencia final.
+#### Nuevos requisitos no funcionales
+- Interfaz diferenciada por rol (alumno, docente, bibliotecario, administrador).
+- Pruebas de usabilidad en distintas fases del PUD.
+- Manual o guía integrada para el usuario.
+- Accesibilidad (cumplimiento de normas WCAG básicas).
+### Compatibilidad
+#### Problemas, mejoras y soluciones
+Garantizar la compatibilidad multiplataforma y la integración con sistemas externos incrementa la complejidad técnica. Hay que considerar versiones distintas de navegadores, dispositivos y sistemas operativos, así como diferencias entre entornos de producción y desarrollo. A cambio, se logra un sistema flexible y ampliable que puede usarse en la universidad a largo plazo. El principal conflicto es con la eficiencia del rendimiento, ya que la adaptación multiplataforma puede ralentizar la ejecución. Se resolverá utilizando frameworks de desarrollo multiplataforma como Spring Boot (backend) y Flutter o React (frontend), que garantizan coherencia y optimizan recursos. Además, se documentarán las dependencias externas en el plan de configuración para mantener controladas las versiones.
+#### Impacto en la planificación
+La compatibilidad afectará tanto al diseño de arquitectura (debe ser modular y desacoplado) como al testing (habrá que probar la aplicación en diferentes entornos). Esto requerirá definir entornos de prueba en Windows, Linux y Android, además de pruebas de integración con el SSO.
+#### Nuevos requisitos no funcionales
+- Comunicación mediante APIs REST con sistemas universitarios (SSO, gestión académica, estadísticas).
+- Adaptación responsive para distintos tamaños de pantalla (móvil, tablet, escritorio).
+- Diseño modular que permita futuras extensiones.
+## Relación con el Proceso Unificado de Desarrollo (PUD)
+En cuanto a la planificación y desarrollo del proyecto según el Proceso Unificado de Desarrollo (PUD), los requisitos de calidad seleccionados (Seguridad, Fiabilidad, Usabilidad y Compatibilidad) se implementarán en las últimas iteraciones del desarrollo de nuestro producto software.
+
+Suponemos que todos los requisitos de calidad tienen la misma prioridad, por lo que se desarrollarán en el orden en el que se presentan en este documento, siguiendo un enfoque incremental. De este modo:
+- En las primeras iteraciones se abordarán los aspectos de Seguridad y Fiabilidad, que constituyen la base del sistema (protección de datos y estabilidad).
+- Posteriormente, se trabajará en la Usabilidad, mejorando las interfaces y la interacción con los diferentes roles de usuario.
+- Finalmente, se implementarán las medidas de Compatibilidad, asegurando la correcta integración con los sistemas de la UCLM y la ejecución en diferentes plataformas.
+
+Esta estrategia permite mantener coherencia entre las fases de análisis, diseño, implementación y pruebas, y garantiza que la calidad se integre como un elemento transversal dentro del proceso de desarrollo, en lugar de tratarse como una tarea final.
+### Estimación temporal de la gestión de calidad
+Hemos decidido, en base a una estimación de proyectos reales, que el tiempo total necesario para la gestión de calidad será aproximadamente un 15% del tiempo total del proyecto.
+
+Para implementarlo de forma estructurada, se realizarán cuatro iteraciones, en las que cada una representará el 25% del tiempo total dedicado a la calidad.  Cada iteración se corresponderá con una de las características principales:
+1. Iteración 1 → Seguridad
+2. Iteración 2 → Fiabilidad
+3. Iteración 3 → Usabilidad
+4. Iteración 4 → Compatibilidad
+
+De esta forma, el trabajo de calidad estará distribuido uniformemente a lo largo del ciclo de vida del sistema, manteniendo el principio de mejora continua que caracteriza al PUD.
+### Tablas de esfuerzo y distribución de hora
+A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas, donde se reflejan las métricas, pesos y tiempos asignados a cada una de las características de calidad seleccionadas.
+
+<img width="660" height="96" alt="planificación_calidad" src="https://github.com/user-attachments/assets/a839abc7-3169-4830-800c-971de1172e72" />
+
+
+
+
+|    Aspecto     | Horas totales | Requisitos | Análisis | Diseño | Implementación | Pruebas |
+| :------------: | :-----------: | :--------: | :------: | :----: | :------------: | :-----: |
+|   Seguridad    |      133      |     7      |    20    |   33   |       47       |   27    |
+|   Fiabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
+|   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
+| Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
