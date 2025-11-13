@@ -27,7 +27,7 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 	- 1º - Qué tanto se necesita el requisito para establecer la funcionalidad de otros requisitos (a más dependan de este se le dará mayor prioridad).
 	- 2º - Importancia para el cliente: tendrán más importancia los requisitos para el funcionamiento básico de la aplicación (gestiones y controles) y posteriormente se le dará más importancia a elementos con interfaz ya que el cliente podrá ver mejor el progreso del sistema.
 	- 3º - Dificultad, los requisitos más complejos como controles serán más difíciles que sistemas de interacción como recibir notificaciones o acceder a un buscador.
-- Para el cálculo del esfuerzo en horas de cada fase de una iteración, se ha aproximado mediante porcentajes de tiempo de un caso de uso completo, basándonos en una media entre el porcentaje usado para los ejercicios y en un estudio por internet de las horas que emplean las empresas reales en cada fase, quedando estos porcentajes de acuerdo a los siguientes:
+- Para el cálculo del esfuerzo en horas de cada fase de una iteración, se ha aproximado mediante porcentajes de tiempo de un caso de uso completo, basándonos en una media entre el porcentaje usado para los ejercicios y en un estudio por internet de las horas que emplean las empresas reales en cada fase, quedando estos porcentajes:
 	 - Requisitos = 5% (a menos que sean más de 6 horas en cuyo caso se reparten las horas equitativamente entre el resto)
 	- Análisis = 15%
 	- Diseño = 25%
@@ -91,17 +91,25 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 ## Requisitos no funcionales
 
 |  ID  |               Nombre               |                                                           Descripción                                                           |
-|:----:|:----------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------:|
+| :--: | :--------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------: |
 | RNF1 | Compatibilidad e interoperabilidad |        La aplicación debe integrarse fácilmente con otros servicios de la universidad (SSO, sistemas de gestión, etc.).         |
 | RNF2 |            Arquitectura            |                                    El sistema debe tener una arquitectura cliente-servidor.                                     |
 | RNF3 |            Portabilidad            | Debe poder ejecutarse en distintos sistemas operativos (Windows, Linux, Mac, Android, iPhoneOS, iPadOS) y accederse por la web. |
 | RNF4 |           Accesibilidad            |                        Se busca favorecer que cada persona pueda interactuar como desee con el sistema.                         |
-| RNF5 |           Mantenibilidad           |                            El sistema debe ser fácil de mantener, actualizar y mejorar en un futuro.                            |
+
 ### Requisitos no funcionales tras gestión de calidad
 
-| ID  | Nombre | Descripción |
-|:---:|:------:|:-----------:|
-|     |        |             |
+|  ID   |                                  Nombre                                  |                            Descripción                            |
+| :---: | :----------------------------------------------------------------------: | :---------------------------------------------------------------: |
+| RNF5  | Cifrado de contraseñas y datos sensibles en tránsito (HTTPS) y en reposo |       Define medidas concretas para proteger la información       |
+| RNF6  |          Define medidas concretas para proteger la información           |          Garantiza la recuperación ante pérdida de datos          |
+| RNF7  |              Logs de eventos y alertas ante fallos críticos              |        Permite detectar y gestionar errores en producción         |
+| RNF8  |     Monitoreo en tiempo real del estado del servidor y base de datos     |        Controla el estado del sistema para prevenir caídas        |
+| RNF9  |           Controla el estado del sistema para prevenir caídas            | Asegura que el sistema sea fácil de usar y evaluado objetivamente |
+| RNF10 |                 Manual o guía integrada para el usuario                  |           Mejora la experiencia y reduce errores de uso           |
+| RNF11 |           Accesibilidad (cumplimiento de normas WCAG básicas)            |       Garantiza acceso a usuarios con diversidad funcional        |
+| RNF12 |         Adaptación responsive para distintos tamaños de pantalla         |          Mejora la experiencia en distintos dispositivos          |
+| RNF13 |              Diseño modular que permita futuras extensiones              |    Facilita futuras mejoras sin alterar el núcleo del sistema     |
 
 
 _Para más detalles y justificación de ellos, consultar más abajo en [Gestión de calidad](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0#gesti%C3%B3n-de-calidad)_
@@ -209,7 +217,7 @@ Tras realizar la planificación, obtenemos el siguiente resultado en cuanto a co
 
 
 
-_Este cálculo de horas y coste incluye también el coste de realizar la Gestión de Calidad y reuniones, además del dinero que se invierte en la fase de inicio y final._
+_Este cálculo de coste incluye también el coste de realizar todas las iteraciones, la Gestión de Calidad y las reuniones, además del dinero que se invierte en la fase de inicio y final._
 
 _Para ver los costes en mayor detalle, consultar [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)_
 # Agenda del proyecto
@@ -264,10 +272,7 @@ Implementar seguridad robusta afecta directamente al tiempo de desarrollo y prue
 #### Impacto en la planificación
 Se deberán destinar iteraciones específicas a la configuración de seguridad y validación. El equipo deberá incluir tareas de testing de penetración o simulación de ataques básicos para comprobar robustez.
 #### Nuevos requisitos no funcionales
-- Gestión de usuarios y roles con autenticación integrada al SSO.
 - Cifrado de contraseñas y datos sensibles en tránsito (HTTPS) y en reposo.
-- Sistema de logs y auditorías con posibilidad de exportar registros.
-- Control de acceso a recursos mediante autorización por rol.
 ### Fiabilidad
 #### Problemas, mejoras y soluciones
 La fiabilidad exige una infraestructura estable y mecanismos de respaldo, lo cual incrementa los recursos necesarios (almacenamiento, servidores o servicios en la nube). Sin embargo, reduce las interrupciones y mejora la satisfacción de los usuarios, que confían en un servicio disponible y predecible. El coste y tiempo adicional podrían afectar a la entrega final. Para mitigar esto, se priorizarán los mecanismos más críticos de fiabilidad (por ejemplo, copias de seguridad y recuperación básica) y se documentará la ampliación futura en el plan de mantenimiento.
@@ -275,7 +280,6 @@ La fiabilidad exige una infraestructura estable y mecanismos de respaldo, lo cua
 Se requerirá reservar una parte del calendario de desarrollo (en torno al 10–15% del tiempo total de la fase de implementación) para crear scripts de respaldo y validaciones automáticas. También habrá que planificar pruebas de estrés y recuperación dentro de las pruebas finales del sistema.
 #### Nuevos requisitos no funcionales
 - Copias de seguridad automáticas diarias de la base de datos.
-- Sistema de restauración de datos ante errores.
 - Logs de eventos y alertas ante fallos críticos.
 - Monitoreo en tiempo real del estado del servidor y base de datos.
 ### Usabilidad
@@ -284,7 +288,6 @@ Diseñar una interfaz personalizada para cada tipo de usuario puede aumentar el 
 #### Impacto en la planificación
 Durante la fase de diseño se deberán crear prototipos visuales (mockups) y validarlos antes de codificar. En la fase de pruebas se deberán incluir tests de interfaz y feedback de usuarios piloto. Esto puede extender la fase de elaboración, pero garantiza una mejor experiencia final.
 #### Nuevos requisitos no funcionales
-- Interfaz diferenciada por rol (alumno, docente, bibliotecario, administrador).
 - Pruebas de usabilidad en distintas fases del PUD.
 - Manual o guía integrada para el usuario.
 - Accesibilidad (cumplimiento de normas WCAG básicas).
@@ -294,7 +297,6 @@ Garantizar la compatibilidad multiplataforma y la integración con sistemas exte
 #### Impacto en la planificación
 La compatibilidad afectará tanto al diseño de arquitectura (debe ser modular y desacoplado) como al testing (habrá que probar la aplicación en diferentes entornos). Esto requerirá definir entornos de prueba en Windows, Linux y Android, además de pruebas de integración con el SSO.
 #### Nuevos requisitos no funcionales
-- Comunicación mediante APIs REST con sistemas universitarios (SSO, gestión académica, estadísticas).
 - Adaptación responsive para distintos tamaños de pantalla (móvil, tablet, escritorio).
 - Diseño modular que permita futuras extensiones.
 ## Relación con el Proceso Unificado de Desarrollo (PUD)
