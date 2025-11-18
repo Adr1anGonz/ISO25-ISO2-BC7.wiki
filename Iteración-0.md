@@ -137,7 +137,7 @@ Además, las horas se repartirán de acuerdo con las siguientes proporciones:
 
 La justificación completa de la prioridad asignada a cada caso de uso, así como los cálculos, tablas y hojas de cálculo empleadas para la estimación del esfuerzo y la creación de la planificación se encuentran en estos documentos:
 - [Anexo - Planificación](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQAOmzUI3_aTT5-oiOo7f-J3AfJwOkQSkg5ubSUvZo9eocw?e=nN3LLC)
-- [Anexo - Cálculo planificación y agenda](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/diego_oliver_alu_uclm_es/EbrhhFMelWZDuykqVAdL6skBcA-OZ0-MskchFM5zt7-e7w?e=kqSM8i)
+- [Anexo - Cálculo planificación y agenda]([Anexo - Cálculo planificación y agenda.xlsx](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jose_diaz5_alu_uclm_es/IQAeUPsFAc5VR5jV4LOtFa1TAeXtSW5a2dM6_gdWPntgheI?e=iqD3oq))
 
 Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y esfuerzos:
 
@@ -230,6 +230,119 @@ Tras el reparto de horas y el cálculo de costes, así quedaría nuestra agenda 
 
 ---
 # Gestión de configuración
+## Introducción
+El objetivo del plan de la gestión de configuración es desarrollar una guía que nos permitirá poder identificar cada cambio que se va a hacer en el proyecto y conseguir la propiedad de trazabilidad que nos permite trazar el estado de cada actualización/cambio que se haga, desde el inicio hasta la incorporación definitiva. En resumen, nos va a permitir proteger la integridad del producto software que se va a desarrollar desde la identificación de requisitos hasta la retirada del software.
+
+El alcance de este plan de gestión de configuración es el mismo que el del proyecto completo, el desarrollo de un software capaz de gestionar una biblioteca universitaria.
+
+Este plan de CM nos ayudará a trabajar según la **ISO 12207** que indica como gestionar y controlar los elementos y configuraciones de un sistema durante la totalidad de su ciclo de vida. Y también nos alineará con el **estándar IEEE 829** lo que nos garantiza que la integridad de nuestro software estará protegida.
+
+Algunos de los términos clave de este plan de CM son los siguientes:
+- **Línea base:** colección de versiones de componentes que construyen un sistema.
+- **Ramificación:** creación de una nueva línea base a partir de una versión ya existente.
+- **Petición de cambio:** petición de un cliente para hacer un cambio en la línea base de la configuración.
+- **Control de configuración:** elemento de CM, consistente en la evaluación, aprobación o desaprobación, y aplicación de los cambios en los elementos de configuración después de establecer formalmente su identificación.
+- **Liberación**: conjunto de software publicado de una aplicación, que puede contener parcial o totalmente la aplicación.
+## Criterios para la identificación de los elementos de configuración
+Los elementos de configuración en este proyecto serán los componentes de software que se van a desarrollar. Estos componentes contendrán uno o varios casos de uso. En cada iteración sólo se podrá implementar un caso de uso, tal y como especificamos en nuestros supuestos.
+## Limitaciones y suposiciones que afectan al plan
+- Durante sábados, domingos y festivos el equipo no trabajará.
+- El equipo está compuesto por 6 personas únicamente.
+- La jornada laboral es de 8 horas al día (40 semanales).
+- El resto de los supuestos tomados en el documento de planificación pueden afectar al plan.
+## Responsabilidades y autoridades del plan
+### Configuration Management Authority
+Este rol lo ocupara el coordinador del proyecto Adrián González. Sus responsabilidades son:
+- Asegurar la integridad de los elementos del CM.
+- Asegurar el registro y documentación de los cambios realizados.
+- Controlar las versiones de los elementos y las líneas base.
+- Asegurar la implementación correcta de los cambios que ya han sido aprobados.
+- Supervisar las actividades relacionadas con la gestión de configuración.
+### Configuration Control Board (CCB)
+Este grupo está formado por Diego Oliver y Asier Lizcano. Son responsables de:
+- Evaluar cómo afectan los cambios propuestos al proyecto.
+- Aceptar o rechazar los cambios propuestos a los elementos de configuración.    
+- Evaluar y aceptar o rechazar todas las peticiones de cambios propuestos.
+- Seguir el plan de CM y en el caso de necesitar realizar una modificación realizar una petición de cambio a la CCB.
+- Garantizar la aplicación correcta de los cambios aprobados.
+- No tienen ninguna autoridad en sí, pero pueden proponer cambios.
+## Organización del proyecto
+El equipo se organiza conforme a los roles y planificación descritos en el documento de planificación y la hoja de cálculo de este.
+
+## Responsabilidades de CM
+- **Identificar** que elementos estarán bajo el control del plan de CM.
+- **Control de cambios:** Definir quien se encargará de aprobar o rechazar los cambios, y de que se implementen correctamente.
+- **Control de versiones:** Garantizar que las versiones se desarrollen de manera correcta y preservando la integridad del proyecto.
+- **Auditoria y verificación:** Realizar reuniones antes de realizar una liberación con el objetivo de verificar que se cumplen con los requisitos preestablecidos y que los elementos están controlados y documentados.
+
+## Políticas aplicables, directivas y procedimientos
+### Política de control de cambios
+Todos los cambios propuestos deben documentarse a través de una **Petición de cambio**. Los cambios solo podrán implementarse si han sido aprobados previamente por la Configuration Management Authority o la CCB, dependiendo del impacto del cambio.
+### Política de versionado
+Para controlar el versionado y etiquetado se hará uso de Semantic Versioning. Formato: M.m.p
+- M = Mayor: cambios incompatibles en la API.
+- m = menor: cambios compatibles con versiones anteriores.
+- p = parche: pequeños arreglos o correcciones compatibles con versiones anteriores.
+### Proceso de almacenamiento de incrementos
+Todos los cambios, incrementos y versiones se almacenan en un repositorio en GitHub.
+### Diseño de ramas (Git Flow)
+Usamos varias ramas para organizar el desarrollo del producto software:
+- **Main**: Es la rama principal, donde se encuentran las versiones mayores del producto (la versión para la entrega final).
+- **Release**: En esta rama almacenamos las versiones menores del producto.
+- **Develop**: Existe una rama de este tipo por componente (11 en total), en las que se desarrolla de manera individual cada componente.
+- **Testing**: De manera paralela a _develop_, se encuentran otras 11 ramas de este tipo para realizar el testing de cada componente antes de incluirlos en la rama _release_.
+- **Hotfix**: Adicionalmente, se podrán encontrar estas ramas para solucionar errores encontrados una vez que el componente ha pasado a la rama _release_, para probar y corregir el error sin modificar la rama propiamente dicha.
+
+![Imagen 1](https://github.com/user-attachments/assets/277fb727-2537-4162-8e20-618fba0b28ac)
+
+
+
+
+### Normas y estándares
+La gestión de configuración estará alineada con el estándar IEEE 828 y la norma ISO 12207.
+## Actividades planificadas, agendas y recursos
+### Agenda
+La agenda es la misma que la contenida en la planificación del proyecto, las fechas de realización de cada componente coinciden con las fechas establecidas para los casos de uso con los que están asociados.
+### Recursos
+Para el control de versiones y asegurar la trazabilidad de los cambios se usará Git y GitHub. Para realizar un seguimiento de las solicitudes de cambio y su estado actual (aprobada, rechazada, implementada, en revisión) se empleará Microsoft Excel.
+##  Construcción del sistema
+Para llevar a cabo el desarrollo, hemos agrupado los casos de uso en componentes. Se ha decidido que cada componente estará formado por los casos de uso que compartan la misma prioridad.
+
+|  Componente   |             Casos de uso              | Versión |                                                   Descripción                                                    |
+| :-----------: | :-----------------------------------: | :-----: | :--------------------------------------------------------------------------------------------------------------: |
+| Componente 1  |              CU29, CU31               |  0.1.0  |                                        Validar sesión e informes básicos.                                        |
+| Componente 2  |        CU18, CU20, CU25, CU26         |  0.2.0  |                      Configuración del sistema y gestión de usuarios, préstamos y permisos.                      |
+| Componente 3  |      CU6, CU16, CU19, CU21, CU28      |  0.3.0  |             Gestión de materiales y recursos, control de reservas e integración con otros sistemas.              |
+| Componente 4  | CU1, CU3, CU9, CU13, CU22, CU23, CU30 |  0.4.0  |                  Búsqueda general, reservas, informes operativos y actualizaciones del sistema.                  |
+| Componente 5  |      CU4, CU8, CU12, CU24, CU27       |  0.5.0  | Recursos electrónicos, gestión de bibliografía y clubes de lectura, auditoría de actividades y espacios físicos. |
+| Componente 6  |            CU2, CU11, CU14            |  0.6.0  |               Acceso a clubes de lectura, búsqueda por asignaturas y gestión de grupos de estudio.               |
+| Componente 7  |              CU10, CU17               |  0.7.0  |                        Acceso a grupos de estudio y solicitud de estudios bibliométricos.                        |
+| Componente 8  |                  CU7                  |  0.8.0  |                                           Notificaciones automáticas.                                            |
+| Componente 9  |                 CU15                  |  0.9.0  |                                         Consulta de estadísticas de uso.                                         |
+| Componente 10 |                  CU5                  | 0.10.0  |                                       Consulta de historial de préstamos.                                        |
+| Componente 11 |                Calidad                | 0.11.0  |                 Se implementan los requisitos de calidad seleccionados en la gestión de calidad.                 |
+
+
+Como se ha definido anteriormente, para el versionado se usará Semantic Versioning (formato: M.m.p). Cada versión menor (m) implementa un caso de uso. Por ejemplo, la versión v0.1.0 equivale al desarrollo del conjunto de casos de uso formado por CU29 y CU31 que tienen prioridad 1 (componente 1), luego la versión v0.2.0 corresponde al conjunto de casos de uso de prioridad 2 (componente 2) y así sucesivamente hasta el último componente (el 11) que se nombrara como v0.11.0.
+
+En caso de tener que realizar un cambio en un componente o corregir un error encontrado en el testing se realizará una nueva versión etiquetada de la siguiente forma: v.M.m.p+1. Por ejemplo, si el componente 2 tiene algún error, la nueva versión una vez arreglado este será v0.2.1.
+
+Tras completar el desarrollo de todos los componentes, se realizará una reunión antes de realizar una liberación y si en esa reunión se aprueba la liberación la versión v0.11.0 se convertirá en la versión v1.0.0.
+
+Los requisitos han sido aprobados por todos los integrantes del proyecto. El coordinador del proyecto (Adrián González) será el encargado de aprobar los componentes. Los responsables de cada componente los vemos reflejados en la siguiente tabla:
+
+|    Componente     |   Responsable   |
+| :---------------: | :-------------: |
+| Componente 1 y 2  |  Asier Lizcano  |
+| Componente 3 y 4  |  Diego Oliver   |
+| Componente 5 y 6  |   Miguel Cruz   |
+| Componente 7 y 8  |    Raúl Grey    |
+| Componente 9 y 10 |    José Díaz    |
+|   Componente 11   | Adrián González |
+## Mantenimiento del Plan de CM
+Para mantener el plan, se deben lanzar actualizaciones continuas con los casos de uso planificados y los posibles cambios que puedan sufrir estos. Este plan nos guiará durante el desarrollo para asegurar la correctitud de los cambios aplicados en el proyecto.
+
+_Todo lo anterior está contenido en el documento [Anexo - Gestión de configuración.pdf](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQC6FUzm3RyNR5SJxZJIvDl5AfTRSA-SuHIx1E8vy8LGOyQ?e=Cg7xrU), como parte de la entrega 1 del trabajo teórico._
 
 ---
 # Gestión de calidad
@@ -333,4 +446,4 @@ A continuación, se incluyen las tablas de calidad y la tabla de horas estimadas
 |   Usabilidad   |      133      |     7      |    20    |   33   |       47       |   27    |
 | Compatibilidad |      133      |     7      |    20    |   33   |       47       |   27    |
 
-_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Anexo - Gestión de calidad](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQCAMLgzz4NuSYqWDreYtV9FAa0nbblBq5Cb6VNFrLmSlOw?e=kS5MgT)
+_Toda esta información acerca de la gestión de calidad puede ser consultada también en el  documento [Anexo - Gestión de calidad](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQBExnpRtYICTJwA8Oo6-7buATM1XnOTSIwnHmLju1BncRE?e=MAYOJQ)
