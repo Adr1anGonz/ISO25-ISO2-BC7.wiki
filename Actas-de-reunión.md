@@ -9,4 +9,4 @@
 |    3    |                    [Tutoría con Moisés](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%233-%E2%80%90-Tutor%C3%ADa-con-Mois%C3%A9s)                    | 24/10/25 |
 |    4    |   [Comienzo de avances en la iteración 0](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%234-%E2%80%90-Comienzo-de-avances-en-la-iteraci%C3%B3n-0)    | 6/11/25  |
 |    5    | [Revisión de avances en la iteración 0](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%235-%E2%80%90-Revisi%C3%B3n-de-avances-en-la-iteraci%C3%B3n-0) | 9/11/25  |
-|    6    |         [Finalización de la iteración 0](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%236-%E2%80%90-Finalizaci%C3%B3n-de-iteraci%C3%B3n-0)          | 12/11/25 |
+|    6    |        [Finalización de la iteración 0](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%236-%E2%80%90-Finalizaci%C3%B3n-de-la-iteraci%C3%B3n-0)        | 12/11/25 |
