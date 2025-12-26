@@ -1,7 +1,7 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Error en la arquitectura elegida para nuestra aplicación](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Error-en-la-elecci%C3%B3n-de-la-arquitectura-de-nuestra-aplicaci%C3%B3n)
 ---
 ## Un error fatal
-El error más grande que hemos cometido a lo largo del desarrollo ha sido, como bien se puede leer en el título, la elección errónea de la arquitectura para nuestro proyecto a pesar de que estaba bien claro en el enunciado inicial del proyecto. No sabemos muy bien por qué pasamos por alto ese detalle, a pesar de que habíamos visto en repositorios de años anteriores que todos usaban cliente-servidor. 
+Uno de los errores más grande que hemos cometido a lo largo del desarrollo ha sido, como bien se puede leer en el título, la elección errónea de la arquitectura para nuestro proyecto a pesar de que estaba bien claro en el enunciado inicial del proyecto. No sabemos muy bien por qué pasamos por alto ese detalle, a pesar de que habíamos visto en repositorios de años anteriores que todos usaban cliente-servidor. 
 Aun así, lo peor no es que no viésemos el tipo de arquitectura solicitada, si no que no nos dimos cuenta hasta pasados unos días después de entregar el primer entregable teórico, el 14 de noviembre, tal y como se documentó en el acta de la [reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%237-%E2%80%90-Pasos-a-seguir-tras-la-entrega-1) del día 20 de noviembre.
 
 ## Otro error, que casualmente nos vino bien
