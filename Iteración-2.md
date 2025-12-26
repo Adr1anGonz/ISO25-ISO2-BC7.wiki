@@ -119,7 +119,7 @@ La fase de diseño ha sufrido un ahorro de 4 horas para Adrián y 5 para miguel,
 - Raúl Grey Corredor (2 horas)
 
 La fase de implementación al hacerse bajo horas extra ha supuesto un sobrecoste de 48€, pero se han ahorrado 12 horas de trabajo totales que suponen un ahorro monetario de 144€.
-El código generado por esta fase está en la sección de implementación (por parte de servidor y cliente) y es accesible en release en el componente 2, aquí mostraremos únicamente las clases creadas únicamente:
+El código generado por esta fase está en la sección de implementación (por parte de servidor y cliente) y es accesible en release en el componente 2, aquí mostraremos únicamente las clases creadas:
 - Clases  Cliente
 <img width="1567" height="222" alt="image" src="https://github.com/user-attachments/assets/fb130006-6b39-49ab-82d6-23f220d3a531" />
 
@@ -143,7 +143,7 @@ Las 4 horas totales de pruebas se asumen como sobrecoste a 48€, pero se logra 
 
 
 # Resumen y desglose de costes
-En conclusión la Iteración 2 se logró trabajar de forma más efectiva gracias a la practica acumulada durante la Iteración 1, esto se vió reflejado en como se han podido ahorrar horas sobre la planificación original, lo que ahorra un poco en el presupuesto que es esencial teniendo en cuenta el sobrecoste a causa de no haber progresado en los primeros días.
+En conclusión la Iteración 2 se logró trabajar de forma más efectiva gracias a la practica acumulada durante la Iteración 1, esto se vio reflejado en como se han podido ahorrar horas sobre la planificación original, lo que ahorra un poco en el presupuesto que es esencial teniendo en cuenta el sobrecoste a causa de no haber progresado en los primeros días.
 
 ### Ahorros Iteración 2:
 Los ahorros incluyen restar el sobrecoste que supone que se esté haciendo esta iteración en periodo vacacional
