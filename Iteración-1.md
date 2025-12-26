@@ -9,6 +9,7 @@ El objetivo original de la Iteración 1 era desarrollar el RF29, sin embargo se 
 En conclusión en la Iteración 1 se ha realizado el RF31 correspondiente al CU31, el cual en la Iteración 0 determinamos que era: "Al acceder al sistema cualquier usuario no identificado debe iniciar sesión". Se planificarán los elementos necesarios de forma directa para este inicio de sesión como los indirectos como los tipos de usuarios por ejemplo.
 
 La carga de trabajo en la planificación original, nótese como originalmente era la Iteración 2, se distribuyó de la siguiente forma:
+
 <img width="436" height="242" alt="image" src="https://github.com/user-attachments/assets/e0d4fbb5-e097-484e-a621-44cad5d9aad3" />
 
 Para esta iteración se estuvo trabajando con repositorios locales, en físico o compartiendo la información de forma directa, no se subió nada al repositorio hasta la reunión del día 22 de diciembre donde se subió todo de forma coordinada para que todos los miembros aprendieran la metodología de trabajo con github. Una vez en la reunión se subió todo de forma secuencial y respetando el orden real de trabajo que habíamos estado teniendo. Se subieron los documentos a sus carpetas correspondientes, donde todos los diagramas o código se encuentran disponibles para todos, esto aplica para toda futura iteración.
