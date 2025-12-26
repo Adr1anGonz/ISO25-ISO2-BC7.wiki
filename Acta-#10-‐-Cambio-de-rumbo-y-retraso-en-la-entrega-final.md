@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Cambio de rumbo y retraso en la entrega final](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2310-%E2%80%90-Cambio-de-rumbo-y-retraso-en-la-entrega-final)
 ---
-# Acta 10 - Cambio de rumbo y retraso en la entrega final
+# #10 - Cambio de rumbo y retraso en la entrega final
 ## Fecha y hora
 14 de diciembre de 2025 a las 18:00.
 ## Asistentes
