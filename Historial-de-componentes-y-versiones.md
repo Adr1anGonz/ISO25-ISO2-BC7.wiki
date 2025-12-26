@@ -1,3 +1,5 @@
+#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Historial de componentes y versiones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Historial-de-componentes-y-versiones)
+---
 En esta pagina de la wiki, se mostrara el estado de los componentes del proyecto y de la evolución del proyecto en general.
 # Tabla de versionado de componentes
 | Componente | Casos de uso | Estado | Versión | Fecha de finalización |
@@ -15,7 +17,8 @@ En esta pagina de la wiki, se mostrara el estado de los componentes del proyecto
 | Componente 11 | Calidad | Pendiente | 0.11.0 | - |
 
 # Componente actual: componente 2
-Actualmente se está trabajando en el componente 2. <br>
-Casos de uso realizados: CU18 y CU20. <br>
-Caso de uso en proceso: CU25. <br>
-Casos de uso pendientes: CU26. <br>
+Actualmente se está trabajando en el componente 2. 
+
+Casos de uso realizados: CU18 y CU20.
+Caso de uso en proceso: CU25.
+Casos de uso pendientes: CU26.
