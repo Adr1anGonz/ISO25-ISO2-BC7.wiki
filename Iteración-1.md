@@ -1,1 +1,1 @@
-.
+Aquí irá un desglose de la iteración 1, con un resumen final
