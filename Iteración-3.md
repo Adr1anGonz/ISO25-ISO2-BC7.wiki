@@ -85,13 +85,13 @@ También en las pruebas se ha ahorrado tiempo, especialmente para José que ahor
 En conclusión la creación de la Iteración 3 ha sido un éxito teniendo en cuenta los múltiples retrasos que ha sufrido la inclusión del requisito funcional 29 y teniendo en cuenta nuestro error en la iteración anterior, nos hemos sabido adaptar al cambio y hemos conseguido corregir el componente. Es importante mencionar como de nuevo se ha conseguido ahorrar mucho tiempo y dinero, si se sigue con esta dinámica se podría compensar en gran parte las perdidas iniciales.
 
 ### Ahorros Iteración 3:
-- Horas ahorradas: 49
+- Horas ahorradas: 61
 - Días laborables ahorrados: 4
 - Días naturales ahorrados totales: 4
-- Dinero ahorrado: 204€
+- Dinero ahorrado: 348€
 
 ### Sobrecostes y ahorros acumulados:
-- Horas ahorradas trabajadas en iteraciones: 64
+- Horas ahorradas trabajadas en iteraciones: 76
 - Días laborables adicionales: 31
 - Días naturales adicionales: 51
-- Dinero adicional: 3816€
+- Dinero adicional: 3672€
