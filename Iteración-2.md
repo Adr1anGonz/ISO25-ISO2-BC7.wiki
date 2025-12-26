@@ -1,1 +1,1 @@
-.
+Aquí irá la información correspondiente a la iteración 2
