@@ -1,4 +1,6 @@
-# 1. Introducción
+#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) /[Gestión de mantenimiento](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Gesti%C3%B3n-de-mantenimiento)
+---
+# Introducción
 Este documento describe el plan de mantenimiento definido y ejecutado sobre el proyecto general de la **Biblioteca**, desarrollado en **Java** y validado mediante **pruebas unitarias**.
 
 El sistema proporciona las funcionalidades principales asociadas a la gestión bibliotecaria, tales como:
@@ -18,7 +20,7 @@ Todo ello apoyándose en herramientas de **análisis estático** y **testing aut
 - Aumentar la fiabilidad ante futuras modificaciones o ampliaciones  
 
 ---
-# 2. Estado inicial del sistema (evaluación)
+# Estado inicial del sistema (evaluación)
 Antes de ejecutar el plan de mantenimiento, el proyecto contaba con una versión funcional que cubría correctamente los requisitos básicos del dominio del problema.
 
 El sistema era estable y permitía realizar las operaciones principales esperadas. No obstante, tras integrar herramientas de análisis estático y generación de informes, se realizó una evaluación inicial más exhaustiva para detectar debilidades internas no apreciables únicamente desde el uso funcional.
@@ -51,7 +53,7 @@ Las pruebas unitarias existentes:
 > El sistema funciona correctamente, pero existen claras oportunidades de mejora desde el punto de vista del mantenimiento preventivo.
 
 ---
-# 3. Identificación de cambios posibles
+# Identificación de cambios posibles
 A partir del análisis del estado inicial, se identificaron los siguientes cambios potenciales:
 
 | ID | Tipo de mantenimiento | Descripción |
@@ -65,7 +67,7 @@ A partir del análisis del estado inicial, se identificaron los siguientes cambi
 Estos cambios se consideran coherentes con los objetivos del proyecto y adecuados a su tamaño y complejidad.
 
 ---
-# 4. Análisis de impacto y viabilidad
+# Análisis de impacto y viabilidad
 Para cada cambio identificado se realizó un análisis de impacto y viabilidad, con las siguientes conclusiones generales:
 - **Impacto en el sistema:** Bajo  
 - **Riesgo asociado:** Bajo  
@@ -76,7 +78,7 @@ Para cada cambio identificado se realizó un análisis de impacto y viabilidad, 
 Dado que los cambios no afectan significativamente a la funcionalidad existente y aportan beneficios claros a medio y largo plazo, todos fueron considerados **viables y recomendables**.
 
 ---
-# 5. Priorización de los cambios
+# Priorización de los cambios
 
 | Cambio | Prioridad | Justificación |
 |------|----------|---------------|
@@ -87,7 +89,7 @@ Dado que los cambios no afectan significativamente a la funcionalidad existente 
 | C3 | Baja | Mejora la legibilidad y uniformidad |
 
 ---
-# 6. Plan de mantenimiento definido
+# Plan de mantenimiento definido
 Con base en los análisis anteriores, se definió el siguiente plan:
 - **Rama de trabajo:** Mantenimiento  
 - **Responsable:** Equipo del proyecto  
@@ -99,7 +101,7 @@ Con base en los análisis anteriores, se definió el siguiente plan:
 Este plan se considera adecuado y proporcionado para el alcance del proyecto.
 
 ---
-# 7. Ejecución del plan de mantenimiento
+# Ejecución del plan de mantenimiento
 El plan se ejecutó conforme a lo establecido. Las principales acciones fueron:
 - Ampliación y reorganización de pruebas unitarias  
 - Mejora de la cobertura de código  
@@ -108,7 +110,7 @@ El plan se ejecutó conforme a lo establecido. Las principales acciones fueron:
 - Generación de informes mediante `mvn site:site`
 
 ---
-# 8. Estado final del sistema
+# Estado final del sistema
 Tras la ejecución del plan, el sistema presenta los siguientes resultados:
 - **PMD:** Reducción de avisos relevantes  
 - **FindBugs:** Sin errores críticos  
@@ -119,7 +121,7 @@ Tras la ejecución del plan, el sistema presenta los siguientes resultados:
 El sistema es ahora más robusto, claro y preparado para su evolución futura.
 
 ---
-# 9. Comparativa estado inicial vs estado final
+# Comparativa estado inicial vs estado final
 
 | Aspecto             | Estado inicial | Estado final |
 | ------------------- | -------------- | ------------ |
@@ -129,7 +131,7 @@ El sistema es ahora más robusto, claro y preparado para su evolución futura.
 | Mantenibilidad      | Correcta       | Mejorada     |
 
 ---
-# 10. Conclusión
+# Conclusión
 El mantenimiento realizado ha permitido mejorar significativamente la **calidad interna** del proyecto de la Biblioteca sin alterar su funcionalidad.
 
 El uso de herramientas de análisis estático junto con un plan de mantenimiento estructurado ha contribuido a aumentar:
