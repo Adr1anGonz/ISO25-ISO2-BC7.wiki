@@ -1,13 +1,5 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Historial del proyecto](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Historial-del-proyecto)
 ---
-## Contexto y objetivo del trabajo
-
-Este proyecto simula el desarrollo de un **Sistema de Gestión de Biblioteca Universitaria**, documentando el proceso mediante **wiki** y **repositorios**, aplicando el **Proceso Unificado de Desarrollo (PUD)**.  
-Posteriormente, se abordaron los **tres problemas** del segundo enunciado, incluyendo **diseño de pruebas** e **implementación** en repositorios separados.
-Desde el inicio, el equipo persiguió dos objetivos simultáneos:
-1. **Realismo del proyecto**: documentación por iteraciones, trazabilidad, criterios de calidad y estructura de repositorio.
-2. **Entregas evaluables**: avanzar pese a tutorías, cambios de enunciado y carga académica.
----
 ## Línea temporal del proyecto
 ### 15/10/2025 — Reunión inicial: arranque, roles y lectura del enunciado
 - Lectura del enunciado y construcción de una interpretación común.
