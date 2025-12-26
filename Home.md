@@ -1,5 +1,4 @@
 # 👋🏼 Bienvenido al proyecto de Ingeniería de Software II de 2025 del grupo BC7
----
 ## 1️⃣ Introducción
 
 ## 👥 Miembros del equipo
@@ -15,6 +14,8 @@
 |      Raúl Grey       | Experto en Maven |
 
 </div>
+
+
 ## 🛠️ Tecnologías usadas
 <div align="center">
 
@@ -28,6 +29,8 @@
 |  Microsoft Office 365   |    2025    |
 
 </div>
+
+
 ## 🗂️ Documentos y entregas
 - [Entrega 1 - Trabajo teórico](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQD3dP8pMqi5SJmBx-2r0YoTAdKsWuk3Zb7U786t8rXQjqQ?e=jCz2zd)
 - [Anexo - Cálculo planificación y agenda.xlsx](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jose_diaz5_alu_uclm_es/IQAeUPsFAc5VR5jV4LOtFa1TAU3pFeisx1h-9Y0H3PAv9fQ?e=BEx7zG)
