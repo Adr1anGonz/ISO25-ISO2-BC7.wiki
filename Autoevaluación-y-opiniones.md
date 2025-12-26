@@ -46,7 +46,7 @@ dividiendo este proyecto en partes (componentes) y especificando cada parte
 antes de ponerse a trabajar en ella.
 
 ---
-# José Díaz Malaguilla Serrano de la Cruz
+# José Díaz Malaguilla
 .
 
 ---
