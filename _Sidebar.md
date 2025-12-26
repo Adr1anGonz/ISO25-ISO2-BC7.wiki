@@ -1,6 +1,6 @@
 # Índice
 
-###[Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki)
+## [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki)
 - [Historial del proyecto](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Historial-del-proyecto)
 - [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n)
 - [Autoevaluación y opiniones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Autoevaluaci%C3%B3n-y-opiniones)
