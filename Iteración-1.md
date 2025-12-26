@@ -59,7 +59,7 @@ La fase de diseño fue la primera en sufrir un retraso de dos horas por responsa
 - Raúl Grey Corredor (24 horas)
 
 La fase de implementación sufrió el retraso más grande al ser la parte más crítica para este requisito funcional, fue la primera fase que trabajó en el horario vacacional que se había establecido originalmente y que fue eliminado posteriormente por el retraso, las horas extras que se han tenido que hacer para esta fase han sido además todas en el periodo vacacional siendo 8 horas cada uno que con el coste de 24€/h en periodo vacacional supone un sobrecoste de: 384€.
-El código generado por esta fase está en la sección de implementación (por parte de servidor y cliente) y es accesible en release en el componente 1, aquí mostraremos únicamente las clases creadas unicamente:
+El código generado por esta fase está en la sección de implementación (por parte de servidor y cliente) y es accesible en release en el componente 1, aquí mostraremos las clases creadas unicamente:
 - Clases  Cliente
 <img width="1570" height="392" alt="image" src="https://github.com/user-attachments/assets/de9f85b8-47ed-4832-a193-f0629e8382f6" />
 
@@ -75,7 +75,7 @@ El código generado por esta fase está en la sección de implementación (por p
 - Miguel Cruz Ureña (9 horas)
 
 Todas las pruebas se hicieron en periodo vacacional así que todas irán en sobrecostes, también todos tardaron 6 horas más de lo planificado en realizar todas las pruebas debido a la complejidad estas, por tanto el desglose de sobrecostes es: 18 horas de trabajo secuencial x 12€/h (coste adicional por estar horas extra) + 24 horas de trabajo secuencial adicional x 24€/h coste de hacer exclusivamente horas extra = 792€ de sobrecostes para las pruebas.
-La fase de pruebas implementó clases de prueba que al igual que en la fase anterior su código se puede ver dentro de las carpetas correspondientes, aquí mostraremos las clases creadas:
+La fase de pruebas implementó clases de prueba que al igual que en la fase anterior su código se puede ver dentro de las carpetas correspondientes, aquí mostraremos las clases de prueba creadas:
 - Clases de pruebas Cliente
 <img width="1571" height="390" alt="image" src="https://github.com/user-attachments/assets/2a02e321-5d95-41e2-a31b-0a066bec699c" />
 
