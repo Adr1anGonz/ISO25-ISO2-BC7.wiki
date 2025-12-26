@@ -1,7 +1,5 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Diseño de ramas](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Dise%C3%B1o-de-ramas)
 ---
-# Branching design (BC7)
-
 En este proyecto seguimos un **modelo basado en Git Flow**, adaptado a nuestro desarrollo **por componentes** y con una **rama de testing por componente** antes de consolidar una release. Este diseño garantiza **trazabilidad**, **integridad de versiones** y un flujo claro desde el desarrollo hasta la entrega final.
 
 ![ramas](https://github.com/user-attachments/assets/98b9e8f6-8a75-4187-bbd6-021c3e288c84)
