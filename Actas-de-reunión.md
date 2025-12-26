@@ -1,6 +1,7 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n)
 ---
 # Índice
+<div align="center">
 
 | ID acta |                                                                                            Título                                                                                             |  Fecha   |
 | :-----: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------: |
@@ -16,3 +17,4 @@
 |   10    |             [Cambio de rumbo y retraso en la entrega final](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2310-%E2%80%90-Cambio-de-rumbo-y-retraso-en-la-entrega-final)             | 14/12/25 |
 |   11    |                    [Reunión previa a la segunda entrega](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2311-%E2%80%90-Reuni%C3%B3n-previa-a-la-segunda-entrega)                     | 18/12/25 |
 |   12    |               [Subida de iteración 1 y carga de trabajo](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2312-%E2%80%90-Subida-de-iteraci%C3%B3n-1-y-carga-de-trabajo)                | 22/12/25 |
+</div>
