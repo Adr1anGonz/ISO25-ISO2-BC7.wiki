@@ -7,6 +7,7 @@ Al inicio de esta iteración Adrián dándole un repaso a la iteración anterior
 En cuanto a la Iteración y su requisito funcional, por fin realizamos el RF29 que debe resolver el caso de uso 29 el cual dice: "Los administradores del sistema deben de poder crear reportes de uso a nivel institucional, rendimiento del sistema, datos históricos, métricas, etc…".
 
 La carga de trabajo en la planificación original, nótese como originalmente era la Iteración 1, se distribuyó de la siguiente forma:
+
 <img width="441" height="243" alt="image" src="https://github.com/user-attachments/assets/effa2a55-ed6e-44ed-88aa-095151aa2c7b" />
 
 Al igual que la iteración anterior se logró ahorrar tiempo y días de trabajo gracias de nuevo a la experiencia acumulada, aunque sí que es cierto que de nuevo se trabajó menos con github esta vez y más con visual paradigm online u otras herramientas más rápidas debido a que era Nochebuena y Navidad, motivo también por el que se tardó en subir el contenido a github, aún así logramos ganar tiempo pero se sigue trabajando en periodo vacacional lo que aumenta el coste haciendo que el desglose se quede así:
