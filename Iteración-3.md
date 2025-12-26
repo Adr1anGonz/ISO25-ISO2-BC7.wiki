@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Iteraciones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones) / [Iteración 3](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-3)
 ---
-## Iniciada: 23/12/2025 - Terminada: 23/12/2025
+## Iniciada: 24/12/2025 - Terminada: 25/12/2025
 # Introducción
 Al inicio de esta iteración Adrián dándole un repaso a la iteración anterior descubrió el error mencionado en el apartado de la wiki correspondiente a la Iteración 2, esto supuso que había que hacer el RF29 fuera de orden, alterando su orden original por segunda vez, a mayores se debía corregir el Componente 1 donde ya se había incluido la Iteración 2 con el requisito funcional equivocado, el plan de acción para corregirlo fue el siguiente: una vez terminada la Iteración 3 seguiría su ciclo natural, de develop se mandaría a testing para hacer las pruebas y de ahí tras las pruebas de vuelta a develop y de normal se quedaría en develop a no ser que fuera a formar un componente pero dado que su componente ya estaba formado no tocaba llevárselo a release, sin embargo había que arreglar el Componente 1 así que se llevó a release donde se llevó toda la rama a hacerle un hotfix ahí se distribuyeron correctamente los elementos y se arregló con éxito el Componente 1, además para no dejar "suelto al contenido de la Iteración 2" se le creó de forma anticipada el Componente 2, finalmente tras aplicar el parche se devolvió resuelto a release, esta tarea fue realizada por Diego.
 
