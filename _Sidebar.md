@@ -10,6 +10,7 @@
 - ✅ [Gestión de calidad](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0#gesti%C3%B3n-de-calidad)
 - 🔧 [Gestión de mantenimiento](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Gesti%C3%B3n-de-mantenimiento)
 - 👨‍💻 [Práctica desarrollo de software con LLMs](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Pr%C3%A1ctica-Desarrollo-de-software-con-LLMs)
+- 📃 [Documentos](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki#%EF%B8%8F-documentos-y-entregas)
 
 ## 📊 [Iteraciones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones)
 ### Fase inicial
