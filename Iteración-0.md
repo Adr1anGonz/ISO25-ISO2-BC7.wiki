@@ -137,7 +137,7 @@ Además, las horas se repartirán de acuerdo con las siguientes proporciones:
 
 La justificación completa de la prioridad asignada a cada caso de uso, así como los cálculos, tablas y hojas de cálculo empleadas para la estimación del esfuerzo y la creación de la planificación se encuentran en estos documentos:
 - [Anexo - Planificación](https://pruebasaluuclm-my.sharepoint.com/:b:/g/personal/jose_diaz5_alu_uclm_es/IQAOmzUI3_aTT5-oiOo7f-J3AfJwOkQSkg5ubSUvZo9eocw?e=nN3LLC)
-- [Anexo - Cálculo planificación y agenda]((https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jose_diaz5_alu_uclm_es/IQAeUPsFAc5VR5jV4LOtFa1TAeXtSW5a2dM6_gdWPntgheI?e=iqD3oq))
+- [Anexo - Cálculo planificación y agenda]((https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/jose_diaz5_alu_uclm_es/IQAeUPsFAc5VR5jV4LOtFa1TAeXtSW5a2dM6_gdWPntgheI?e=iqD3oq)
 
 Con todo ello, nuestros requisitos han quedado con las siguientes prioridades y esfuerzos:
 
