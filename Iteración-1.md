@@ -88,7 +88,7 @@ En conclusión la Iteración 1 solo se extendió dos días adicionales a la plan
 
 ### Sobrecostes Iteración 1:
 - Horas trabajadas en iteraciones adicionales: 16
-- Días laborables adicionales: 2
+- Días laborables adicionales: 2 (todos los días del periodo vacacional navideño se considerarán laborables por las modificaciones)
 - Días naturales adicionales totales: 2
 - Dinero adicional: 1224€
 
