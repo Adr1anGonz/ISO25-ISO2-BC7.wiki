@@ -3,10 +3,32 @@
 # Introducción
 En esta iteración nuestro objetivo será establecer nuestra planificación del PUD, estimar la duración y coste del proyecto, y la agenda que seguiremos para el resto de iteraciones. 
 
-Aquí irá un desglose de la iteración 1, con un resumen final
+# Requisitos
+### Responsables:
+- Asier Lizcano Castaño
+- José Díaz-Malaguilla Serrano de la Cruz
 
+# Análisis
+### Responsables:
+- Asier Lizcano Castaño
+- José Díaz-Malaguilla Serrano de la Cruz
 
-RESUMEN FINAL:
+# Diseño
+### Responsables:
+- Adrián González Ruiz
+- Miguel Cruz Ureña
+
+# Implementación
+- Diego Oliver Ortiz
+- Raúl Grey Corredor
+
+# Pruebas
+- Asier Lizcano Castaño
+- José Díaz-Malaguilla Serrano de la Cruz
+- Adrián González Ruiz
+- Miguel Cruz Ureña
+
+# Resumen y desglose de costes
 Sobrecostes iteración 0:
 Días desde fin iteración 0:
 15 días (sin contar días de reuniones ni días no laborables), esto ha supuesto un sobrecoste monetario de 5000€ (se ha extrapolado el coste de 1000€ en 3 días original viendo el coste/día)
