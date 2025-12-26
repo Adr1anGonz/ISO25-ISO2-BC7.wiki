@@ -11,6 +11,7 @@ En la parte derecha se encuentra un menú personalizado para una visita más agr
 - La parte de [gestión de configuración](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0#gesti%C3%B3n-de-configuraci%C3%B3n) de nuestra planificación, así como la parte de [gestión de calidad](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0#gesti%C3%B3n-de-calidad).
 - La [gestión de mantenimiento](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Gesti%C3%B3n-de-mantenimiento) para complementar el proyecto.
 - Una página con dos repositorios en referencia a la práctica sobre [desarrollo de software con LLMs](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Pr%C3%A1ctica-Desarrollo-de-software-con-LLMs).
+En la [sección inferior a lo anterior](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones), se encuentran desglosadas cada iteración, documentadas en todas sus fases.
 ## 👥 Miembros del equipo
 <div align="center">
 
