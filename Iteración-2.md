@@ -7,6 +7,7 @@ No se desglosará de nuevo los sobrecostes previos ya que están explicados en l
 La iteración 2 acabó implementando el RF18 correspondiente al caso de uso 18, este caso de uso buscaba lo siguiente: "Alta, baja y modificación de usuarios de tipo docente y estudiante.". Aunque como hemos mencionado se hiciese en orden equivocado se puede apreciar que el caso de uso a implementar tenía una alta relación con el caso de uso de la Iteración 1 lo que agilizó mucho el proceso para realizar este requisito funcional.
 
 La carga de trabajo en la planificación original, nótese como originalmente era la Iteración 3, se distribuyó de la siguiente forma:
+
 <img width="437" height="242" alt="image" src="https://github.com/user-attachments/assets/14141749-3744-4192-8aa8-48bdea528c1e" />
 
 Esta iteración logró hacerse más rápido de lo esperado, se esperaba que fuera a tomar 22 horas concurrentes de esfuerzo, lo que supondría estar 3 días con la iteración, pero el hecho de haber trabajado en la 1 con elementos relacionados con esta redujeron la carga a 5 horas concurrentes, para esta iteración se trabajó más en la distancia haciendo un mayor uso de github gracias a la reunión de finalización de la Iteración 1, ahí nuestro equipo ganó mucha experiencia manejándose con la herramienta, pero se siguió haciendo cosas en local o presencial.
