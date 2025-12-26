@@ -15,7 +15,7 @@ En esta pagina de la wiki, se mostrara el estado de los componentes del proyecto
 | Componente 11 | Calidad | Pendiente | 0.11.0 | - |
 
 # Componente actual: componente 2
-Actualmente se está trabajando en el componente 2.
-Casos de uso realizados: CU18 y CU20
-Caso de uso en proceso: CU25
-Casos de uso pendientes: CU26
+Actualmente se está trabajando en el componente 2. <br>
+Casos de uso realizados: CU18 y CU20. <br>
+Caso de uso en proceso: CU25. <br>
+Casos de uso pendientes: CU26. <br>
