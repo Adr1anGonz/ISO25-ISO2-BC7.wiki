@@ -1,5 +1,5 @@
 # 👋🏼 Bienvenido al proyecto de Ingeniería de Software II de 2025 del grupo BC7
-## 1️⃣ Introducción
+## ℹ️ Introducción
 Esta es la wiki para la simulación del desarrollo del proyecto de Gestión de Biblioteca Universitaria. En ella documentaremos todo el proceso de la realización de este proyecto usando el Proceso Unificado de Desarrollo y la parte de testing de los tres problemas del segundo enunciado, los cuales se encuentran en tres repositorios adjuntos en este.
 
 En la parte derecha se encuentra un menú personalizado para una visita más agradable a esta wiki. En él se puede encontrar:
