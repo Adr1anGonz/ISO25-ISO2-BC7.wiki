@@ -21,7 +21,7 @@
 - 4️⃣ [Iteración 4](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-4)
 - 🔮 [Iteraciones futuras](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-5)
 
-## Problemas des 2º enunciado
+## 📓 Problemas del 2º enunciado
 - [Problema 1](https://github.com/Adr1anGonz/ISO25-ISO2-BC7-Problema1)
 - [Problema 2](https://github.com/Adr1anGonz/ISO25-ISO2-BC7-Problema2)
 - [Problema 3](https://github.com/Adr1anGonz/ISO25-ISO2-BC7-Problema3)
