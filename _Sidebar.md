@@ -14,7 +14,7 @@
 ## [Iteraciones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones)
 ### Fase inicial
 - [Iteración 0](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-0)
-### Fase de elaboración
+### Desarrollo de iteraciones
 - [Iteración 1](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-1)
 - [Iteración 2](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-2)
 - [Iteración 3](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-3)
