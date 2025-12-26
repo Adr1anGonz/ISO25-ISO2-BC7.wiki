@@ -1,7 +1,8 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Iteraciones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones) / [Iteración 1](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-1)
 ---
 # Introducción
-En esta iteración nuestro objetivo será establecer nuestra planificación del PUD, estimar la duración y coste del proyecto, y la agenda que seguiremos para el resto de iteraciones. 
+El objetivo original de la Iteración 1 era desarrollar el RF29, sin embargo se tomo de forma unánime la decisión de realizar en primer lugar el RF31, el cual se iba a realizar originalmente en la Iteración 2. El motivo de este cambio es la relevancia e importancia del sistema de inicio de sesión, al realizar la planificación en la Iteración 0 no se tuvo en cuenta de forma completa (sí parcialmente pues se le asignó una alta prioridad y se conocía lo fundamental que era el sistema), a la hora de empezar con el desarrollo de la iteración el equipo al completo vio rápidamente que era inviable continuar realizando el RF29 como parte de la primera iteración y consideramos que era esencial cambiar lo antes posible al desarrollo del elemento más fundamental, siendo la gestión de usuarios, este cambio se hizo de forma tan anticipada que no ha supuesto sobrecostes de tiempo dinero, la iteración se terminó retrasando posteriormente, pero por motivos ajenos a este cambio.
+En conclusión en la Iteración 1 se ha realizado el RF31 correspondiente al CU31, el cual en la Iteración 0 determinamos que era: "Al acceder al sistema cualquier usuario no identificado debe iniciar sesión."
 
 # Requisitos
 ### Responsables:
