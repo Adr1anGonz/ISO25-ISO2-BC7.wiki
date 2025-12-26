@@ -30,6 +30,7 @@ Es decir, el proyecto redondeando valores a la alza, ahora durará 1049 horas y 
 - El periodo de desarrollo de la fase de calidad y de despliegue final asumimos que es el mismo manteniendo incluso los fines de semana.
 Se nos queda una agenda así:
 <img width="815" height="506" alt="image" src="https://github.com/user-attachments/assets/2f1ce43c-edf3-463f-9357-424004fc434b" />
+
 En conclusión trabajar horas extra y la aceleración que ha logrado nuestro equipo ha logrado que se reduzca la fecha de finalización del proyecto del 24 de abril de 2026 al 12 de marzo de 2026.
 
 
