@@ -38,6 +38,7 @@ A fin de completar el enunciado para tener todos los datos necesarios para reali
 # Requisitos
 ## Requisitos funcionales
 ### Estudiantes
+
 |  ID  |                   Nombre                    | Descripción                                                                                 |
 | :--: | :-----------------------------------------: | ------------------------------------------------------------------------------------------- |
 | RF1  | Búsqueda general del catálogo bibliográfico | Permitir buscar libros, revistas, tesis o recursos digitales por título, autor o categoría. |
@@ -330,6 +331,7 @@ En caso de tener que realizar un cambio en un componente o corregir un error enc
 Tras completar el desarrollo de todos los componentes, se realizará una reunión antes de realizar una liberación y si en esa reunión se aprueba la liberación la versión v0.11.0 se convertirá en la versión v1.0.0.
 
 Los requisitos han sido aprobados por todos los integrantes del proyecto. El coordinador del proyecto (Adrián González) será el encargado de aprobar los componentes. Los responsables de cada componente los vemos reflejados en la siguiente tabla:
+<div align="center">
 
 |    Componente     |   Responsable   |
 | :---------------: | :-------------: |
@@ -339,6 +341,9 @@ Los requisitos han sido aprobados por todos los integrantes del proyecto. El coo
 | Componente 7 y 8  |    Raúl Grey    |
 | Componente 9 y 10 |    José Díaz    |
 |   Componente 11   | Adrián González |
+
+</div>
+
 ## Mantenimiento del Plan de CM
 Para mantener el plan, se deben lanzar actualizaciones continuas con los casos de uso planificados y los posibles cambios que puedan sufrir estos. Este plan nos guiará durante el desarrollo para asegurar la correctitud de los cambios aplicados en el proyecto.
 
