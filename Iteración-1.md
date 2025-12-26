@@ -1,3 +1,8 @@
+#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Iteraciones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraciones) / [Iteración 1](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Iteraci%C3%B3n-1)
+---
+# Introducción
+En esta iteración nuestro objetivo será establecer nuestra planificación del PUD, estimar la duración y coste del proyecto, y la agenda que seguiremos para el resto de iteraciones. 
+
 Aquí irá un desglose de la iteración 1, con un resumen final
 
 
