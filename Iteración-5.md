@@ -23,7 +23,7 @@ De aquí podemos obtener que el promedio de sobrecoste es de 420€ por iteraci�
 - Ahorro aproximado al reducir las horas: 9810.45€
 - Coste final aproximado se sumará el sobrecoste acumulado hasta ahora de 3420€: 14384,55€
 
-Es decir el proyecto redondeando valores a la alza ahora durará 1049 horas y costará 14384,55€ lo que supone un ahorro con respecto al proyecto original de 9811€, en cuanto al día en el que acabará nuestro proyecto la cosa también mejora mucho, teniendo en cuenta los factores que hemos definido a lo largo del proyecto y los de reducción de tiempo que hemos analizado tenemos entonces:
+Es decir, el proyecto redondeando valores a la alza, ahora durará 1049 horas y costará 14384,55€ lo que supone un ahorro con respecto al proyecto original de 9811€, en cuanto al día en el que acabará nuestro proyecto la cosa también mejora mucho, teniendo en cuenta los factores que hemos definido a lo largo del proyecto y los de reducción de tiempo que hemos analizado tenemos entonces:
 - Las vacaciones de navidad están canceladas por tanto se trabaja en ese periodo a costa de ser horas extra.
 - Los fines de semana y festivos se trabaja también de nuevo pagándose como horas extra.
 - Aproximadamente el tiempo que se tarda en hacer una iteración es de un día.
