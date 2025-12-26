@@ -36,6 +36,7 @@ planificación inicial. A pesar de eso al final creo que hemos sabido localizar 
 fallos, coordinarnos y realizar las tareas sin volver a estancarnos. En la parte final
 del proyecto he visto un grupo mucho más coordinado y con un buen
 funcionamiento, capaz de cumplir los objetivos establecidos para cada día.
+
 En conclusión, este proyecto me ha servido no solo para darme cuenta de la
 importancia de seguir una planificación y tener una estructura inicial la cual es
 necesaria para que el proyecto se realice de la manera correcta, sino que también
@@ -47,7 +48,13 @@ antes de ponerse a trabajar en ella.
 
 ---
 # José Díaz Malaguilla
-.
+Por mi parte creo que puedo afirmar que este trabajo ha sido el más intenso y realista en lo que llevo de carrera. No sólo por el simple hecho de simular el desarrollo de una aplicación, lo más realista posible, si no porque nos hemos encontrado con un montón de problemas y situaciones que estoy seguro que ocurren a diario, tales como no tener idea de por donde continuar, fallos grandes que te hacen replantearte si estas trabajando en la dirección adecuada...
+
+Destacaría que la parte que más me ha costado ha sido todo lo relacionado con testing, seguramente por ser la primera vez que me enfrento a ello. Otro aspecto que me ha costado ha sido trabajar a diario tal y como se sugería en el enunciado. Un aspecto fundamental que hemos ido dejando de lado y que ha desembocado en retrasos grandes y en casi no poder entregar nada en la entrega final debido a las pocas iteraciones que hemos logrado desarrollar dentro del tiempo "límite". 
+
+En cuanto a la parte del equipo, he trabajado muy a gusto con los demás miembros, aunque sí reconozco que las primeras semanas había cierto desorden ya que no había una figura de liderazgo clara. Reconozco también que nunca fue mi intención ocuparla y que tal vez, hubiera sido de ayuda tomar acción desde el minuto 0. De todos modos, creo que sin serlo he aportado todo lo que he podido al equipo, en general ha salido bien para lo mal que pintaba en algunos momentos y que, a pesar que en los últimos días he tenido que enfocarme casi exclusivamente en la documentación, he aprendido mucho acerca del proceso unificado de desarrollo, de trabajar en equipo y de todas las herramientas que hemos empleado para ello.
+
+Me llevo una buena experiencia, aunque sabiendo que podríamos haber hecho mucho más y apuntar hacia un trabajo de sobresaliente. No me gusta conformarme con lo mínimo pero en algunas situaciones, algo es mejor que no entregar nada. No quiero decir que nuestro trabajo sea malo, al contrario, creo que desde el comienzo hasta la primera entrega y luego desde que decidimos retrasar la entrega final hemos dado el 200%. Sin embargo, como he mencionado antes, los días que dejamos de lado el proyecto, han pesado mucho y hubieran sido vitales para entregar un trabajo mucho más completo.
 
 ---
 # Asier Lizcano
