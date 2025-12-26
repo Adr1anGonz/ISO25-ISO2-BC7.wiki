@@ -103,4 +103,17 @@ Al mismo tiempo, me llevo una experiencia positiva en cuanto al trabajo en equip
 
 ---
 # Raúl Grey
-.
+Durante este laboratorio he participado en varias partes del trabajo: **código, pruebas, repositorio y documentación**. En mi forma de trabajar, a veces tiendo a centrarme primero en lo urgente para que el proyecto avance. Esto resulta útil para desbloquear tareas, pero también me ha hecho ver que, si no se acompaña de una planificación clara, se puede perder tiempo volviendo atrás o ajustando detalles al final.
+
+Lo que más me ha costado no ha sido tanto subir contenidos, sino sobre todo la parte de **código y tests**, ya que es ahí donde realmente se comprueba si la lógica está bien implementada y si el sistema responde como se espera. La organización del proyecto (ramas, carpetas, wiki, etc.) la fui aprendiendo con rapidez, pero he comprobado que una buena organización facilita mucho el trabajo de programación y pruebas, y ayuda a que el grupo tenga claro qué está terminado y qué no.
+
+También he comprendido mejor la **importancia de los tests como herramienta real de trabajo**. No son solo un requisito: cuando algo falla, el test obliga a revisar la lógica y a detectar casos que no se habían contemplado. En ese sentido, los tests permiten trabajar con mayor seguridad y corregir el código con criterio, en lugar de “probar cosas” sin saber exactamente qué está fallando.
+
+A nivel de equipo, considero que hemos hecho cosas bien: nos hemos coordinado, hemos ido comentando lo que faltaba y hemos sacado adelante las tareas repartiendo el trabajo. Donde más hemos sufrido ha sido en la **gestión del tiempo**, ya que todos tenemos otras asignaturas y eso influye en llegar con margen a las entregas. Aun así, en los momentos más complicados, entre todos hemos empujado para que la entrega saliera adelante.
+
+Si tuviera que repetir el laboratorio, intentaría aplicar las siguientes mejoras:
+- Planificar mejor desde el principio, aunque sea con un listado simple y prioridades claras.
+- Cerrar cada parte completamente antes de pasar a la siguiente  
+- Realizar revisiones cortas y más frecuentes, para no dejar comprobaciones importantes para el final.
+
+En resumen, este proyecto me ha ayudado a aprender a trabajar mejor en equipo y a valorar la combinación entre **organización y verificación**. Me llevo experiencia práctica en cómo coordinarme con otros, cómo utilizar GitHub de forma más eficaz en trabajos en grupo y, sobre todo, cómo apoyarme en los tests para asegurar que el código cumple con lo esperado.
