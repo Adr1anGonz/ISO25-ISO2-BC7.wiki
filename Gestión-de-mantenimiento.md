@@ -1,4 +1,4 @@
-#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) /[Gestión de mantenimiento](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Gesti%C3%B3n-de-mantenimiento)
+#### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Gestión de mantenimiento](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Gesti%C3%B3n-de-mantenimiento)
 ---
 # Introducción
 Este documento describe el plan de mantenimiento definido y ejecutado sobre el proyecto general de la **Biblioteca**, desarrollado en **Java** y validado mediante **pruebas unitarias**.
