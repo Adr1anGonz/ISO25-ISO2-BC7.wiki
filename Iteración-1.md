@@ -76,15 +76,15 @@ El código generado por esta fase está en la sección de implementación (por p
 
 Todas las pruebas se hicieron en periodo vacacional así que todas irán en sobrecostes, también todos tardaron 6 horas más de lo planificado en realizar todas las pruebas debido a la complejidad estas, por tanto el desglose de sobrecostes es: 18 horas de trabajo secuencial x 12€/h (coste adicional por estar horas extra) + 24 horas de trabajo secuencial adicional x 24€/h coste de hacer exclusivamente horas extra = 792€ de sobrecostes para las pruebas.
 La fase de pruebas implementó clases de prueba que al igual que en la fase anterior su código se puede ver dentro de las carpetas correspondientes, aquí mostraremos las clases creadas:
-- Clases  Cliente
+- Clases de pruebas Cliente
 <img width="1571" height="390" alt="image" src="https://github.com/user-attachments/assets/2a02e321-5d95-41e2-a31b-0a066bec699c" />
 
-- Clases Servidor
+- Clases de pruebas Servidor
 <img width="1562" height="217" alt="image" src="https://github.com/user-attachments/assets/ee4f97fa-55ca-4fb5-b8f0-092bef0a6bad" />
 
 
 # Resumen y desglose de costes
-En conclusión la Iteración uno solo se extendió dos días adicionales a la planificación original (tanto laborables como naturales), sin embargo los sobrecostes se han engordado mucho por realizar parte de la iteración en el periodo vacacional. En cuanto a como está realizada para el proyecto ha sido un éxito.
+En conclusión la Iteración 1 solo se extendió dos días adicionales a la planificación original (tanto laborables como naturales), sin embargo los sobrecostes se han engordado mucho por realizar parte de la iteración en el periodo vacacional. En cuanto a como está realizada para el proyecto ha sido un éxito.
 
 ### Sobrecostes Iteración 1:
 - Horas trabajadas en iteraciones adicionales: 16
