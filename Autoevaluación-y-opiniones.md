@@ -65,8 +65,19 @@ En cuanto al trabajo en equipo, el mayor enemigo ha sido el **tiempo**. Compagin
 En resumen, este laboratorio me ha ayudado a identificar claramente mis puntos fuertes y débiles. Me manejo bien avanzando con el código, pero debo mejorar en la parte de validación y en la elaboración de tests más pensados y limpios. También me llevo la idea de que la **organización del repositorio, la documentación y las evidencias** no son un simple relleno, sino una parte fundamental del trabajo real, especialmente cuando se trabaja en grupo y hay una entrega final.
 
 ---
-# Diego Oliver Ortiz
-.
+# Diego Oliver
+Tengo bastantes aspectos que criticarme a mí mismo. Para empezar, me gustaría hablar de lo más evidente en relación con nuestro proyecto, y es el **mes de retraso** que acumulamos. Aunque yo estuviera igual de ocupado y confuso con respecto al laboratorio que mis compañeros, esto no justifica que intentase hacer poco por sacar adelante el trabajo.
+
+Cumplimos bien hasta la entrega del primer entregable de teoría, pero a partir de ahí reinó el caos. Considero que debería haber hecho más de mi parte para evitar esa confusión y para lograr encarrilar el laboratorio. Esta situación se relaciona directamente con mi segunda y mayor autocrítica: creo que **debería haber asumido un rol más claro de líder y director del proyecto**.
+
+Yo no tenía grupo de laboratorio inicialmente y me uní por José. Al no conocer al resto de compañeros, me dejé llevar dentro de la jerarquía del liderazgo, lo cual fue un error por mi parte. Confié en que la situación estaba bajo control, con José gestionando los *issues* y Adrián como responsable del grupo.
+
+Sin embargo, durante las últimas dos semanas considero que he estado realmente **llevando el timón del proyecto**: mostrando a los compañeros cómo hacer las cosas, organizando reuniones, gestionando la planificación, la wiki y asegurándome de que todo estuviera listo a tiempo. A partir de esa gestión, las cosas empezaron a salir adelante y el trabajo fue tomando forma, pasando de tener muy poco a contar con un proyecto estructurado.
+
+Por todo ello, creo que tras finalizar la entrega de Teoría 1 debí haber asumido un rol de liderazgo **más pronunciado y proactivo**. Estoy convencido de que esto habría ayudado al equipo a no sentirse tan perdido, a contar con un camino más claro y a avanzar con menos agobio y mayor claridad.
+En parte, considero que mi indecisión inicial y mi espera a que otra persona liderase el proyecto han contribuido a que el retraso se pronunciase aún más.
+
+Esta experiencia me ha servido para darme cuenta de la importancia de asumir responsabilidades cuando la situación lo requiere. Un liderazgo temprano y activo no solo facilita la organización del trabajo, sino que también aporta seguridad y dirección al equipo, reduciendo el estrés y los retrasos en proyectos colaborativos.
 
 ---
 # Miguel Cruz
