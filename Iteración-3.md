@@ -73,7 +73,7 @@ El código generado por esta fase está en la sección de implementación (por p
 - Adrián González Ruiz (2 horas)
 - Miguel Cruz Ureña (2 horas)
 
-También en las pruebas se ha ahorrado tiempo, especialmente para José que ahorra 4 horas, el ahorro total ha sido de 11 horas de trabajo acumulado, en coste supondrá el adicional del periodo vacacional quedando a 96€, pero se consigue ahorrar 132€, las clases de prueba que han creado se muestran a continuación: 
+También en las pruebas se ha ahorrado tiempo, especialmente para José que ahorra 4 horas, el ahorro total ha sido de 11 horas de trabajo acumulado, el coste añade el adicional del periodo vacacional quedando a 96€, pero se consigue ahorrar 132€, las clases de prueba que han creado se muestran a continuación: 
 - Clases de prueba Cliente
 <img width="1567" height="302" alt="image" src="https://github.com/user-attachments/assets/d51dff1b-f823-4235-8177-8f686e611215" />
 
