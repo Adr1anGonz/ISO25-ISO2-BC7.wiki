@@ -14,5 +14,5 @@
 |    8    |                               [Tutoría con Moisés #2](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%238-%E2%80%90-Tutor%C3%ADa-con-Mois%C3%A9s-%232)                                | 26/11/25 |
 |    9    | [Informe y discusión sobre los retrasos en el desarrollo](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%239-%E2%80%90-Informe-y-discusi%C3%B3n-sobre-los-retrasos-en-el-desarrollo) | 10/12/25 |
 |   10    |             [Cambio de rumbo y retraso en la entrega final](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2310-%E2%80%90-Cambio-de-rumbo-y-retraso-en-la-entrega-final)             | 14/12/25 |
-|   11    |                                                           [no estuve](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2311)                                                           | 18/12/25 |
-|   12    |                                                           [no estuve](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2312)                                                           | 22/12/25 |
+|   11    |                    [Reunión previa a la segunda entrega](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2311-%E2%80%90-Reuni%C3%B3n-previa-a-la-segunda-entrega)                     | 18/12/25 |
+|   12    |               [Subida de iteración 1 y carga de trabajo](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%2312-%E2%80%90-Subida-de-iteraci%C3%B3n-1-y-carga-de-trabajo)                | 22/12/25 |
