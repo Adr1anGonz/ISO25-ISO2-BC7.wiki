@@ -23,6 +23,16 @@ De aquí podemos obtener que el promedio de sobrecoste es de 420€ por iteraci�
 - Ahorro aproximado al reducir las horas: 9810.45€
 - Coste final aproximado se sumará el sobrecoste acumulado hasta ahora de 3420€: 14384,55€
 
-Es decir el proyecto redondeando valores a la alza ahora durará 1049 horas y costará 14384,55€ lo que supone un ahorro con respecto al proyecto original de 9811€, en cuanto al día en el que acabará nuestro proyecto ahí nuestra aceleración no mejorará mucho las cosas, ya que al iniciar la Iteración 1 partíamos con 55 días naturales de retraso y además tenemos actualmente la política de una iteración al día lo que provocará que las iteraciones más tardías y las cuales estaba planificado que llevasen menos tiempo ocuparán un día entero para solo un par de horas de trabajo, quitando los periodos vacacionales, festivos y fines de semana tal y como estábamos operando hasta la Iteración 4 y suponiendo que la fase de desarrollo de calidad durará lo mismo que en el planteamiento original estimamos que la agenda quedará así
+Es decir el proyecto redondeando valores a la alza ahora durará 1049 horas y costará 14384,55€ lo que supone un ahorro con respecto al proyecto original de 9811€, en cuanto al día en el que acabará nuestro proyecto la cosa también mejora mucho, teniendo en cuenta los factores que hemos definido a lo largo del proyecto y los de reducción de tiempo que hemos analizado tenemos entonces:
+- Las vacaciones de navidad están canceladas por tanto se trabaja en ese periodo a costa de ser horas extra.
+- Los fines de semana y festivos se trabaja también de nuevo pagándose como horas extra.
+- Aproximadamente el tiempo que se tarda en hacer una iteración es de un día.
+- El periodo de desarrollo de la fase de calidad y de despliegue final asumimos que es el mismo manteniendo incluso los fines de semana.
+Se nos queda una agenda así:
+<img width="815" height="506" alt="image" src="https://github.com/user-attachments/assets/2f1ce43c-edf3-463f-9357-424004fc434b" />
+En conclusión trabajar horas extra y la aceleración que ha logrado nuestro equipo ha logrado que se reduzca la fecha de finalización del proyecto del 24 de abril de 2026 al 12 de marzo de 2026.
+
+
 # Conclusión y mejoras
-En conclusión el proyecto durará 
+En conclusión el proyecto durará menos y costará menos, pero es innegable que los retrasos podrían haber hecho que se logre terminar antes y sin tener que comprometer el bienestar de nuestro equipo obligándoles a trabajar en un periodo en el que no deberían.
+Al final el retraso no se puede eliminar del pasado y lo que mejor puede hacer el equipo es intentar reducir aún más los tiempos, una posible mejora que se podría implementar es la de que una vez se finalice una iteración se pueda pasar directamente a la siguiente, esto ayudaría con las iteraciones del final que tomarán todo un día cuando gracias a las reducciones de tiempo se podría hacer más de una en un día permitiendo al equipo acabar antes, otra posible mejora podría ser la de repartir la carga en "los cuellos de botella del proyecto" lugares donde se ha concentrado más las horas de trabajo como lo han sido la fase de diseño o de implementación.
