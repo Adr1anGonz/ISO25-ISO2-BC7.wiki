@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Actas de reunión](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Actas-de-reuni%C3%B3n) / [Informe y discusión sobre los retrasos en el desarrollo](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Acta-%239-%E2%80%90-Informe-y-discusi%C3%B3n-sobre-los-retrasos-en-el-desarrollo)
 ---
-# Acta #9 - Informe y discusión sobre los retrasos en el desarrollo
+# #9 - Informe y discusión sobre los retrasos en el desarrollo
 ## Fecha y hora
 10 de diciembre de 2025 a las 16:00
 ## Asistentes
