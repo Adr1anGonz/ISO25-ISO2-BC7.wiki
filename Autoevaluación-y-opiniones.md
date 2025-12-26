@@ -1,6 +1,6 @@
 #### [Inicio](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki) / [Autoevaluación y opiniones](https://github.com/Adr1anGonz/ISO25-ISO2-BC7/wiki/Autoevaluaci%C3%B3n-y-opiniones)
 ---
-# Adrián González Ruiz (Coordinador)
+# Adrián González
 Me gustaría empezar hablando un poco sobre mí, soy una persona que suele
 trabajar sobre la marcha y tiendo a no seguir una planificación especifica, lo que
 me lleva muchas veces a hacerme un lio con todas las cosas pendientes o si estoy
